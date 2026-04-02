@@ -1,0 +1,24 @@
+- Name: Berkeley Function Calling Leaderboard
+  Alias: BFCL (Berkeley Function Calling Benchmark)
+  Src:
+    - https://gorilla.cs.berkeley.edu/leaderboard.html
+    - https://github.com/gorilla-llm/berkeley-function-call-leaderboard
+    - https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard
+  Paper: https://gorilla.cs.berkeley.edu/blogs/8_berkeley_function_calling_leaderboard.html
+  Date: "2024-02-26"
+  Task Domain: Function Calling / Tool Use
+  Sub-task: Simple function, Multiple function, Parallel function, Parallel multiple function, Function relevance detection, REST API, SQL, Java, JavaScript, Multi-turn conversations
+  Difficulty Levels: Easy to Hard (simple single-function to complex multi-turn multi-function scenarios)
+  Evaluation Method: AST-based evaluation (parses function calls to verify name, parameters, types) and executable function evaluation (executes API calls for exact/structural match); Prompt-based evaluation for non-FC models; Format sensitivity testing
+  Metrics Reported: Overall Accuracy (unweighted average of all sub-categories), Cost (USD), Latency (seconds), per-category accuracy for AST-based and execution-based evaluations
+  Test Set Size: ~2,000 question-function-answer pairs across Python (1680), Java (100), JavaScript (50), REST API (70), SQL (100); Multi-turn: 1000 cases across 5 categories
+  Config: ""
+  Multi-Turn: true
+  Context Length: Long-context scenarios supported (V3 multi-turn includes long-context evaluation)
+  Multi-Language: Python, Java, JavaScript, REST API, SQL
+  Multi-Modal: false
+  Reproducibility: High (GitHub repo, HuggingFace dataset, PyPI package bfcl-eval for reproduction)
+  Used by:
+    - Gorilla LLM (UC Berkeley)
+    - Various LLM function-calling evaluations
+  Extras: BFCL V2 (Aug 2024) added enterprise-contributed data; BFCL V3 (Sept 2024) added multi-turn and multi-step function calling; Supports FC (native function calling) and Prompt (text-generation walk-around) modes; Covers 40 sub-domains including Mathematics-Algebra, Sports-Soccer, Finance-Mortgage; Includes function relevance detection to test hallucination prevention; AST evaluation verifies function name matching, required parameter presence, and strict type checking

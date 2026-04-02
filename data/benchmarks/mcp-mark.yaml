@@ -1,0 +1,22 @@
+- Name: "MCPMark"
+  Alias: "MCPMark: Stress-Testing Comprehensive MCP Benchmark"
+  Src:
+    - "https://github.com/eval-sys/mcpmark"
+    - "https://mcpmark.ai"
+  Paper: "https://arxiv.org/abs/2509.24002"
+  Date: "2025-07-01"
+  Task Domain: "General Agent"
+  Sub-task: "MCP Tool Use"
+  Difficulty Levels: ""
+  Evaluation Method: "Ready-to-run tasks with strict automated verification via `verify.py` scripts. Isolated sandboxes prevent account/data pollution"
+  Metrics Reported: "Pass@1, Pass@k, Pass^k, Avg@k for stability comparisons"
+  Test Set Size: 127
+  Config: ""
+  Multi-Turn: true
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: false
+  Reproducibility: "Pinned MCP server versions (GitHub MCP Server v0.15.0, Notion MCP Server @1.9.1); auto-resume for failed tasks with retryable pattern matching"
+  Used by:
+    - ""
+  Extras: "Comprehensive stress-testing MCP benchmark evaluating model and agent capabilities in real-world MCP use. Evaluates across Notion, GitHub, Filesystem, Postgres, and Playwright. Auto-compaction feature (`--compaction-token N`) for long conversations. Apache 2.0 license. 404 stars, 35 forks on GitHub."

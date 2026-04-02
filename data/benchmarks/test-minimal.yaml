@@ -1,0 +1,19 @@
+- Name: AA-LCR
+  Alias: Artificial Analysis Long Context Reasoning
+  Src:
+    - https://huggingface.co/datasets/ArtificialAnalysis/AA-LCR
+  Date: 2025-12
+  Task Domain: Long Context
+  Sub-task: Multi-document reasoning, Information synthesis across sources
+  Difficulty Levels: Hard
+  Evaluation Method: Accuracy (multiple choice questions requiring reasoning across documents)
+  Metrics Reported: Accuracy
+  Test Set Size: 100
+  Multi-Turn: false
+  Context Length: ~100k input tokens per document set (average)
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High
+  Used by:
+    - Artificial Analysis
+  Extras: AA-LCR includes 100 hard text-based questions requiring reasoning across multiple real-world documents. Each document set averages ~100k input tokens. Questions cannot be directly retrieved and require reasoning from multiple information sources. Document categories include Academia and other domains.

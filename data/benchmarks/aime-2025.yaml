@@ -1,0 +1,21 @@
+- Name: AIME 2025
+  Alias: 2025 American Invitational Mathematics Examination
+  Src:
+    - https://artificialanalysis.ai/evaluations/aime-2025
+    - https://artofproblemsolving.com/wiki/index.php/2025_AIME_I
+    - https://artofproblemsolving.com/wiki/index.php/2025_AIME_II
+  Date: "2025"
+  Task Domain: STEM & Reasoning
+  Sub-task: Mathematical problem solving (competition math - AIME level)
+  Difficulty Levels: Advanced (AIME level)
+  Evaluation Method: Code execution for numerical answers (exact match, integers 0-999)
+  Metrics Reported: Accuracy
+  Test Set Size: 30
+  Multi-Turn: false
+  Context Length: N/A
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High
+  Used by:
+    - Artificial Analysis (AI benchmarking)
+  Extras: All 30 problems from 2025 AIME I and AIME II combined. AIME is a 15-problem per exam, 3-hour examination administered in two sessions per year. All problems are answered by an integer between 0 and 999. Tests olympiad-level mathematical reasoning across algebra, geometry, number theory, and combinatorics.

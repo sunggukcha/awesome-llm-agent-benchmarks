@@ -1,0 +1,18 @@
+- Name: FACTS
+  Alias: FACTS Benchmark, FACTS-Parametric
+  Src:
+    - https://github.com/runshengdu/facts_benchmark
+  Task Domain: Factual Question Answering
+  Sub-task: Entity fact retrieval (birthdays, heights, populations, causes of death, family relations, professional records, geographic facts, events, institutional information)
+  Evaluation Method: Model-as-a-Judge - judge model compares predictions against gold-standard answers; grading performed 3 times for robustness
+  Metrics Reported: Binary score (1.0 if all 3 judgments are CORRECT, 0.0 otherwise); mean score across tasks
+  Test Set Size: Unclear (hundreds of QA pairs in FACTS-Parametric-public.csv)
+  Config: YAML-based configuration for models and evaluators
+  Multi-Turn: false
+  Context Length: Not specified
+  Multi-Language: English (Wikipedia-sourced factual questions)
+  Multi-Modal: false
+  Reproducibility: YAML configuration files (models.yaml, evaluators.yaml); environment variable configuration for API keys; resume capability for interrupted evaluations
+  Used by:
+    - Unknown (no publicly listed users)
+  Extras: Async and concurrent API calls via asyncio; streaming support; incremental JSON result saving; CSV-based dataset with topic labels and token counts

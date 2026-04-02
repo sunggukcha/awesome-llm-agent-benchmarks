@@ -1,0 +1,22 @@
+- Name: "MCP-Atlas"
+  Alias: "MCPAtlas: MCP Server for the CNCF Landscape"
+  Src:
+    - "https://github.com/aryasoni98/mcpatlas"
+    - "https://mcp-atlas.vercel.app"
+  Paper: ""
+  Date: "2026-03-01"
+  Task Domain: "General Agent"
+  Sub-task: "Cloud-Native Project Discovery and Tool Use"
+  Difficulty Levels: ""
+  Evaluation Method: "Prometheus metrics endpoint for monitoring tool usage stats and project counts"
+  Metrics Reported: "Request tracking, tool usage stats, uptime monitoring"
+  Test Set Size: 2400
+  Config: ""
+  Multi-Turn: true
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: false
+  Reproducibility: "Fully open-source with Docker, Homebrew, and source build options; CLI companion tool for local validation"
+  Used by:
+    - ""
+  Extras: "An open-source Model Context Protocol server providing AI assistants access to CNCF Landscape with 2,400+ cloud-native projects. Enables querying, comparing, and contributing to CNCF projects through AI tools. 15 MCP tools for search, project retrieval, comparison, relationship mapping. Knowledge graph with 130+ curated CNCF integration edges. Built with Rust (v1.85+). Apache-2.0 license. Note: This is primarily an MCP server/tool rather than a research benchmark."

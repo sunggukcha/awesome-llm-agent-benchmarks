@@ -1,0 +1,25 @@
+- Name: AlignBench
+  Alias: Multi-dimensional Chinese Alignment Benchmark (多维度中文对齐评测基准)
+  Src:
+    - https://github.com/THUDM/AlignBench
+  Paper: https://arxiv.org/abs/2311.18743
+  Date: 2023-11 (originally announced); accepted to ACL 2024
+  Task Domain: Alignment
+  Sub-task: Multi-dimensional evaluation of Chinese LLMs' alignment including language ability, understanding, reasoning, writing, role-play, and professional knowledge
+  Difficulty Levels: Various (covers fundamental to professional level tasks)
+  Evaluation Method: Multi-dimensional, rule-calibrated LLM-as-Judge approach using GPT-4-0613 with Chain-of-Thought reasoning for explanations and ratings
+  Metrics Reported: Scores (1-10 scale for overall and per-dimension evaluation)
+  Test Set Size: 683
+  Multi-Turn: false
+  Multi-Language: Chinese
+  Multi-Modal: false
+  Reproducibility: High (open-source with code, data, and LLM generations available on GitHub)
+  SOTA (Best Performance): GPT-4o with 8.38 overall score (as of June 2024, judged by GPT-4-0613)
+  Used by:
+    - ChatGLM
+    - Qwen (通义千问)
+    - DeepSeek
+    - Yi
+    - Baichuan
+    - Abab
+  Extras: Benchmark contains 8 categories - Fundamental Language Ability (68), Advanced Chinese Understanding (58), Open-ended Questions (38), Writing Ability (75), Logical Reasoning (92), Mathematics (112), Task-oriented Role Play (116), Professional Knowledge (124); Each query includes evidence from reliable web sources; uses human-in-the-loop data curation pipeline

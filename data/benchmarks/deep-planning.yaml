@@ -1,0 +1,22 @@
+- Name: "DeepPlanning"
+  Alias: "DeepPlanning: Benchmarking Long-Horizon Agentic Planning with Verifiable Constraints"
+  Src:
+    - "https://github.com/kevinmichaelchen/deep-planning"
+    - "https://arxiv.org/abs/2601.18137"
+  Paper: "https://arxiv.org/abs/2601.18137"
+  Date: "2026-01-26"
+  Task Domain: "General Agent"
+  Sub-task: "Long-Horizon Planning"
+  Difficulty Levels: ""
+  Evaluation Method: "Tests frontier agentic LLMs on multi-day travel planning and multi-product shopping tasks requiring proactive information acquisition, local constrained reasoning, and global constrained optimization"
+  Metrics Reported: ""
+  Test Set Size: 0
+  Config: ""
+  Multi-Turn: true
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: false
+  Reproducibility: "Code and data are open-sourced to support future research"
+  Used by:
+    - ""
+  Extras: "Addresses gaps in existing LLM planning benchmarks by focusing on active information gathering and fine-grained local constraints. Key factors for success: reliable explicit reasoning patterns and parallel tool use for efficiency trade-offs. Authors: Yinger Zhang, Shutong Jiang, Renhao Li, Jianhong Tu, Yang Su, Lianghao Deng, Xudong Guo, Chenxu Lv, Junyang Lin"

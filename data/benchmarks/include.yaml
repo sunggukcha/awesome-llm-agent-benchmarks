@@ -1,0 +1,21 @@
+- Name: INCLUDE
+  Alias: 'Include: Evaluating Multilingual Language Understanding with Regional Knowledge'
+  Src:
+    - https://huggingface.co/datasets/CohereForAI/include-base-44
+    - https://huggingface.co/datasets/CohereForAI/include-lite-44
+  Paper: https://arxiv.org/abs/2411.19799
+  Date: "2024-11-29"
+  Task Domain: Knowledge
+  Sub-task: Multilingual question answering with regional cultural knowledge across 44 languages
+  Difficulty Levels: Various (derived from local exams across different educational levels)
+  Evaluation Method: Multiple-choice question answering (4-option format) with 5-shot and zero-shot Chain-of-Thought prompting
+  Metrics Reported: Accuracy
+  Test Set Size: 197243
+  Multi-Turn: false
+  Multi-Language: '44 languages: Albanian, Amharic, Arabic, Armenian, Azerbaijani, Basque, Belarusian, Bengali, Bulgarian, Chinese (Mandarin), Croatian, Dutch/Flemish, Estonian, Finnish, French, Georgian, German, Greek, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Kazakh, Korean, Lithuanian, Malay, Malayalam, Nepali, Macedonian, Persian, Polish, Portuguese, Serbian, Spanish, Tagalog, Tamil, Telugu, Turkish, Ukrainian, Urdu, Uzbek, Vietnamese, Russian'
+  Multi-Modal: false
+  Reproducibility: High (open-source, HuggingFace dataset, CC BY 4.0 license)
+  SOTA (Best Performance): GPT-4o 77.1% (5-shot), 79.0% (zero-shot CoT)
+  Used by:
+    - Research Community
+  Extras: 'Comprehensive knowledge- and reasoning-centric benchmark across 44 written languages that evaluates multilingual LLMs for performance in actual language environments where deployed; sourced from local exam sources (not translated English resources); spans 15 scripts across 52 countries; knowledge categories: region-agnostic (34.4%), region-explicit (18.8%), cultural (16.4%), region-implicit (30.4%); models exhibit high variance across languages (GPT-4o ranges from ~50% to ~100% accuracy); instruction tuning often degrades multilingual performance'

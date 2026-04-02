@@ -1,0 +1,23 @@
+- Name: Design2Code
+  Alias: "Design2Code: How Far Are We From Automating Front-End Engineering?"
+  Src:
+    - https://github.com/NoviScl/Design2Code
+    - https://arxiv.org/abs/2403.03163
+    - https://huggingface.co/datasets/SALT-NLP/Design2Code-hf
+    - https://huggingface.co/SALT-NLP/Design2Code-18B-v0
+    - https://salt-nlp.github.io/Design2Code/
+  Task Domain: Multimodal Code Generation
+  Sub-task: HTML/CSS code generation from webpage screenshots (front-end engineering automation)
+  Evaluation Method: Automatic evaluation metrics + human evaluation (pairwise comparison)
+  Metrics Reported: Block-Match (layout), Text (content accuracy), Position (element positioning), Color (color matching), CLIP (visual similarity)
+  Test Set Size: 484 (plus 80 Design2Code-HARD challenging cases)
+  Config: "Python 3.11+; requires playwright install; requires api_keys.json for OpenAI/Google Gemini"
+  Multi-Turn: false
+  Context Length: ""
+  Multi-Language: false
+  Multi-Modal: true
+  Reproducibility: Medium-High (requires API keys; evaluation scripts available; ~1 hour per model)
+  Used by:
+    - Stanford SALT Lab
+    - Academic Research
+  Extras: "NAACL 2025; first real-world benchmark for automated front-end engineering; GPT-4V achieves 49% replacement rate and 64% preference over originals in human evaluation; fine-tuned Design2Code-18B matches Gemini Pro Vision performance"

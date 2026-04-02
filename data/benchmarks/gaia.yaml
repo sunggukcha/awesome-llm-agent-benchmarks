@@ -1,0 +1,9 @@
+- Name: GAIA
+  Alias: A Benchmark for General AI Assistants
+  Src:
+    - https://arxiv.org/abs/2311.12983
+    - https://huggingface.co/spaces/gaia-benchmark/leaderboard
+  Multi-Turn: false
+  Multi-Modal: false
+  Reproducibility: Questions publicly released on HuggingFace; answers to 300 questions retained for leaderboard evaluation; Apache 2.0 license
+  Extras: Designed to test simple-for-humans tasks that challenge advanced AI systems; questions require reasoning, multi-modality handling, web browsing, and tool-use; leaderboard submission via HuggingFace Spaces

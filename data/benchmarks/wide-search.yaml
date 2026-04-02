@@ -1,0 +1,22 @@
+- Name: "WideSearch"
+  Alias: "WideSearch: Benchmarking Agentic Broad Info-Seeking"
+  Src:
+    - "https://github.com/ByteDance-Seed/WideSearch"
+    - "https://widesearch-seed.github.io"
+  Paper: "https://arxiv.org/abs/2508.07999"
+  Date: "2025-08-11"
+  Task Domain: "General Agent"
+  Sub-task: "Broad Information-Seeking"
+  Difficulty Levels: ""
+  Evaluation Method: "Three-stage automated evaluation pipeline combining deterministic checks with LLM-as-a-judge for semantic nuances"
+  Metrics Reported: "Success Rate (SR), Row-level F1 Score, Item-level F1 Score; Aggregation: Avg@N, Pass@N, Max@N"
+  Test Set Size: 200
+  Config: ""
+  Multi-Turn: true
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: false
+  Reproducibility: "Full dataset available on HuggingFace; evaluation code on GitHub; MIT licensed"
+  Used by:
+    - ""
+  Extras: "Tests agents' ability to automate large-scale information-gathering tasks requiring systematic collection and organization into structured outputs. Spans 18 distinct industries (finance, job searching, etc.). Human studies show avg 2.3 hours completion time and 44+ pages consulted per task. Tests exhaustiveness and fidelity at scale, addressing hallucination and incompleteness. 129 stars on GitHub."

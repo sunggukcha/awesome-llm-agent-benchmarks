@@ -1,0 +1,22 @@
+- Name: MMMU-Pro
+  Alias: MMMU-Pro (More Robust Multi-discipline Multimodal Understanding Benchmark)
+  Src:
+    - https://github.com/MMMU-Benchmark/MMMU
+    - https://huggingface.co/datasets/MMMU/MMMU_Pro
+    - https://artificialanalysis.ai/evaluations/mmmu-pro
+  Paper: https://arxiv.org/abs/2409.02813
+  Date: "2024-09-01"
+  Task Domain: Multimodal Understanding
+  Sub-task: Multi-discipline multimodal reasoning across 30 academic disciplines
+  Difficulty Levels: Hard (expert-level)
+  Evaluation Method: Vision-only input format; 10-option multiple choice; text-only questions filtered out; questions embedded within screenshots
+  Metrics Reported: Accuracy (percentage)
+  Test Set Size: 3460
+  Multi-Turn: false
+  Multi-Modal: true
+  Reproducibility: High - test answers publicly released enabling local evaluation
+  SOTA (Best Performance): ~26.9% accuracy (state-of-the-art across tested models)
+  Used by:
+    - Open Source Community
+    - Research Community
+  Extras: 'Enhanced version of MMMU that eliminates shortcuts and guessing strategies via three-step process: (1) filtering questions answerable by text-only models, (2) expanding multiple-choice options from 4 to 10, (3) introducing vision-only input format; covers 30 disciplines across 6 core areas: Art & Design, Business, Science, Health & Medicine, Humanities & Social Science, Tech & Engineering; presented at ACL 2025'

@@ -1,0 +1,18 @@
+- Name: GDPval-AA
+  Alias: GDPval
+  Src:
+    - https://artificialanalysis.ai/evaluations/gdpval-aa
+    - https://arxiv.org/abs/2510.04374
+    - https://huggingface.co/datasets/openai/gdpval
+  Task Domain: Real-world economically valuable tasks across 44 occupations and 9 major industries contributing to US GDP
+  Sub-task: Agentic task completion with shell access and web browsing
+  Evaluation Method: Agentic loop with shell access and web browsing via Stirrup open-source harness; ELO ratings derived from blind pairwise comparisons
+  Metrics Reported: ELO scores for agentic performance on real-world work tasks
+  Test Set Size: 220
+  Multi-Turn: true
+  Multi-Language: English (US)
+  Multi-Modal: false
+  Reproducibility: Public automated grading service at evals.openai.com; open-source gold subset of 220 tasks
+  Used by:
+    - Artificial Analysis
+  Extras: 'Tasks require producing diverse outputs: documents, slides, diagrams, and spreadsheets; developed with industry professionals averaging 14 years of experience; models given shell access and web browsing in agentic loop via Stirrup harness'

@@ -1,0 +1,20 @@
+- Name: Daily-Omni
+  Alias: Daily-Omni
+  Src:
+    - https://github.com/Lliar-liar/Daily-Omni
+    - https://huggingface.co/datasets/liarliar/Daily-Omni
+  Date: "2025"
+  Task Domain: Audio-Visual Multimodal Understanding
+  Sub-task: AV Event Alignment, Event Sequence, Comparative, Context Understanding, Reasoning, Inference
+  Evaluation Method: Multiple-choice questions (A/B/C/D) with video and audio as input; self-evaluated accuracy
+  Metrics Reported: Accuracy (AV Align, Comparison, Context Understanding, Event Sequence, Inference, Reasoning)
+  Test Set Size: 1197
+  Multi-Turn: false
+  Multi-Modal: true
+  Reproducibility: High - Data on HuggingFace, supports video+audio, video-only, and audio-only configs
+  Used by:
+    - OmniVinci
+    - TimeChat-Captioner
+    - Video-SALMONN 2
+    - TAC
+  Extras: Focuses on temporal alignment across audio and visual modalities; covers 10 content categories (Science & Technology, Entertainment, Sports, Education, Lifestyle, etc.); 95 fine-grained content types; 30s/60s video subsets; best open-source performer is Qwen3-Omni-30B-A3B-Thinking (73.60% avg), best closed-source is Gemini 2.5 Flash (73.06% avg); random guess baseline is 25%.

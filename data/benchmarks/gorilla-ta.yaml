@@ -1,0 +1,25 @@
+- Name: Gorilla-Ta
+  Alias: 'Gorilla: Large Language Model Connected with Massive APIs'
+  Src:
+    - https://gorilla.cs.berkeley.edu
+    - https://github.com/ShishirPatil/gorilla
+    - https://arxiv.org/abs/2305.15334
+  Paper: https://arxiv.org/abs/2305.15334
+  Date: "2023-05-24"
+  Task Domain: Tool Use
+  Sub-task: API Call Writing / Function Calling
+  Difficulty Levels: Medium to Hard
+  Evaluation Method: Execution-based evaluation comparing generated API calls against ground truth; uses document retriever for test-time adaptation
+  Metrics Reported: Pass rate / Accuracy
+  Test Set Size: 1318
+  Config: 'APIBench: 1047 HuggingFace, 94 TorchHub, 177 TensorHub APIs'
+  Multi-Turn: false
+  Context Length: N/A
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High - models, code, data, and demo publicly available
+  SOTA (Best Performance): Gorilla outperforms GPT-4 on API call writing tasks
+  Used by:
+    - Research Community
+    - LLM Function Calling Evaluation
+  Extras: Introduces APIBench benchmark; uses document retriever to adapt to documentation changes and mitigate hallucination; finetuned LLaMA-based model; Apache 2.0 licensed

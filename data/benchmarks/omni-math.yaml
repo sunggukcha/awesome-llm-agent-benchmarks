@@ -1,0 +1,11 @@
+- Name: OMNI-MATH
+  Alias: Omni-MATH
+  Src:
+    - https://github.com/KbsdJames/Omni-MATH
+    - https://huggingface.co/datasets/KbsdJames/Omni-MATH
+  Paper: https://arxiv.org/abs/2410.07985
+  Date: "2024-10-10"
+  Multi-Turn: false
+  Multi-Modal: false
+  Reproducibility: Not explicitly specified
+  Extras: Competition-level problems with rigorous human annotation; 33 sub-domains of mathematics; OpenAI o1-mini achieves only 48.56% accuracy on problems rated above difficulty level 5

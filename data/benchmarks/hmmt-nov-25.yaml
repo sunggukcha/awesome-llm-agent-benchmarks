@@ -1,0 +1,22 @@
+- Name: HMMT November 2025
+  Alias: Harvard-MIT Math Tournament November 2025
+  Src:
+    - https://www.hmmt.org
+  Paper: ""
+  Date: 2025-11
+  Task Domain: STEM & Reasoning
+  Sub-task: Mathematical problem solving (competition math)
+  Difficulty Levels: Beginner to Intermediate (high school math competition)
+  Evaluation Method: Code execution for numerical answers, manual grading for proof-based solutions
+  Metrics Reported: Accuracy, Score
+  Test Set Size: ~30-40 problems (Guts round, Individual rounds, Team round)
+  Config: ""
+  Multi-Turn: false
+  Context Length: N/A
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High
+  Used by:
+    - HMMT organizers
+    - Math competition research community
+  Extras: HMMT November tournament held at Harvard. Open to all high school students. Problems cover algebra, geometry, combinatorics, and number theory. The November tournament is typically easier than the February tournament.

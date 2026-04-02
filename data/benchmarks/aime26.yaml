@@ -1,0 +1,22 @@
+- Name: AIME26
+  Alias: 2026 American Invitational Mathematics Examination
+  Src:
+    - https://artofproblemsolving.com/contests/aime
+  Paper: ""
+  Date: 2026
+  Task Domain: STEM & Reasoning
+  Sub-task: Mathematical problem solving (competition math)
+  Difficulty Levels: Advanced (AIME level)
+  Evaluation Method: Code execution for numerical answers (integers 0-999)
+  Metrics Reported: Accuracy
+  Test Set Size: 15 problems (AIME I and AIME II combined)
+  Config: ""
+  Multi-Turn: false
+  Context Length: N/A
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High
+  Used by:
+    - AoPS (Art of Problem Solving)
+    - Math competition research community
+  Extras: AIME is a 15-problem, 3-hour examination. All problems are answered by an integer between 0 and 999. Students qualify based on AMC 10/12 scores. AIME I and AIME II are administered as separate dates each year.

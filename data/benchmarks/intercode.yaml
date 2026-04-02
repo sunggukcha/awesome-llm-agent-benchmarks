@@ -1,0 +1,25 @@
+- Name: InterCode
+  Alias: 'InterCode: Standardizing and Benchmarking Interactive Coding with Execution Feedback'
+  Src:
+    - https://github.com/princeton-nlp/intercode
+    - https://intercode-benchmark.github.io
+    - https://pypi.org/project/intercode-bench/
+  Paper: https://arxiv.org/abs/2306.14898
+  Date: "2023-06-26"
+  Task Domain: Code Generation
+  Sub-task: Interactive coding with execution feedback
+  Difficulty Levels: Varies by environment
+  Evaluation Method: Docker-based code execution with iterative feedback; agents receive execution feedback to guide subsequent attempts until task completion or max steps
+  Metrics Reported: Success Rate (ratio of scores equal to 1.0 over total attempts)
+  Test Set Size: 24
+  Config: ""
+  Multi-Turn: true
+  Context Length: Not specified
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High (Docker containerization, conda environment configuration)
+  SOTA (Best Performance): 'GPT-4: 48.5% (Bash), 37.0% (CTF), 84.4% (SQL)'
+  Used by:
+    - Princeton NLP
+    - Code LLM research community
+  Extras: 'Supports 5 environments: IC-Bash (terminal), IC-CTF (Capture The Flag), IC-Python, IC-SQL, IC-SWE. Published at NeurIPS 2023 Datasets & Benchmark Track. Uses self-contained Docker environments for safe, reproducible execution. Compatible with both seq2seq methods and interactive code generation approaches like ReAct and Plan & Solve prompting.'

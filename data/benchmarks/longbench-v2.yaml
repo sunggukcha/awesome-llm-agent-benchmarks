@@ -1,0 +1,23 @@
+- Name: LongBench v2
+  Alias: LongBench v2
+  Src:
+    - https://github.com/LongBench/LongBench-v2
+    - https://huggingface.co/datasets/zai-org/LongBench-v2
+  Paper: https://arxiv.org/abs/2412.15204
+  Date: 2024-12
+  Task Domain: Long Context
+  Sub-task: Single-document QA, Multi-document QA, Long in-context learning, Long-dialogue history understanding, Code repo understanding, Long structured data understanding
+  Difficulty Levels: Easy, Hard
+  Evaluation Method: Accuracy (multiple-choice questions)
+  Metrics Reported: Accuracy
+  Test Set Size: 503
+  Config: ""
+  Multi-Turn: false
+  Context Length: 8k to 2M words (majority under 128k tokens)
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High
+  Used by:
+    - LongBench team
+    - Various LLM researchers
+  Extras: LongBench v2 contains 503 multiple-choice questions across six task categories. Best-performing LLM achieves 50.1% accuracy, o1-preview achieves 57.7%, and human experts achieve 53.7% (under 15-minute time constraint). Task categories include single/multi-document QA, in-context learning, dialogue understanding, code repo understanding, and structured data understanding.

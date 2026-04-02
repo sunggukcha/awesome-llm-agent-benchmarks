@@ -1,0 +1,22 @@
+- Name: MathVista
+  Alias: 'MathVista: Mathematical Reasoning in Visual Contexts'
+  Src:
+    - https://github.com/lupantech/MathVista
+    - https://mathvista.github.io/
+    - https://arxiv.org/abs/2310.02255
+  Paper: https://arxiv.org/abs/2310.02255
+  Date: "2023"
+  Task Domain: Mathematical Reasoning
+  Sub-task: Visual MathQA, Figure QA, Geometry, Math Word Problems, Textbook QA, Visual QA
+  Difficulty Levels: Hard (expert-level; requires fine-grained visual understanding and compositional reasoning)
+  Evaluation Method: Accuracy evaluation of foundation models on benchmark tasks
+  Metrics Reported: Accuracy (overall accuracy percentage)
+  Test Set Size: 6141
+  Config: 'testmini: 1,000 public examples; test: 5,141 private examples; from 31 datasets including 3 newly created (IQTest, FunctionQA, PaperQA)'
+  Multi-Turn: false
+  Multi-Modal: true
+  Reproducibility: High (code on GitHub, dataset on HuggingFace, evaluation pipelines documented)
+  SOTA (Best Performance): GPT-4V 49.9% originally; InternVL2-Pro 65.84% on testmini (current best)
+  Used by:
+    - Open Source Community
+  Extras: ICLR 2024 Oral (top 1.2% of 7,304 submissions); human baseline 60.3% on testmini

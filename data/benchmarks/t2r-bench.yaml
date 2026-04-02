@@ -1,0 +1,10 @@
+- Name: T2R-bench
+  Alias: Table-to-Report Benchmark
+  Src:
+    - https://arxiv.org/abs/2508.19813
+  Paper: https://arxiv.org/abs/2508.19813
+  Date: "2025-08-27"
+  Multi-Turn: false
+  Multi-Modal: false
+  Reproducibility: High
+  Extras: 457 industrial tables from 19 industry domains, 4 table types, evaluated 25 LLMs

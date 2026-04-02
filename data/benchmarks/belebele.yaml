@@ -1,0 +1,21 @@
+- Name: Belebele
+  Alias: 'The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants'
+  Src:
+    - https://huggingface.co/datasets/facebook/belebele
+  Paper: https://arxiv.org/abs/2308.16884
+  Date: "2023-08-31"
+  Task Domain: Language Understanding
+  Sub-task: Multiple-choice reading comprehension (MRC) with passages from Flores-200
+  Difficulty Levels: Varies across 122 languages (high-, medium-, and low-resource)
+  Evaluation Method: Multiple-choice question answering (4 options per question)
+  Metrics Reported: Accuracy
+  Test Set Size: 900
+  Multi-Turn: false
+  Context Length: Variable (short passage-based)
+  Multi-Language: 122 language variants (including high-, medium-, and low-resource languages)
+  Multi-Modal: false
+  Reproducibility: High (open-source, HuggingFace dataset, CC BY 4.0 license)
+  SOTA (Best Performance): Not publicly reported in detail; evaluated on MLMs and LLMs
+  Used by:
+    - Research Community
+  Extras: Each question is based on a short passage from the Flores-200 dataset; designed to discriminate between models with different levels of general language comprehension; covers diverse scripts (Latin, Arabic, Cyrillic, Devanagari, etc.); published at ACL 2024

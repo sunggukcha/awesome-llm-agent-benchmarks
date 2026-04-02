@@ -1,0 +1,19 @@
+- Name: VIR-Bench
+  Alias: 'VIR-Bench: Evaluating Geospatial and Temporal Understanding of MLLMs via Travel Video Itinerary Reconstruction'
+  Src:
+    - https://arxiv.org/abs/2509.19002
+  Paper: https://arxiv.org/abs/2509.19002
+  Date: "2025-09-23"
+  Task Domain: Multimodal MLLM Evaluation
+  Sub-task: Geospatial-temporal understanding, itinerary reconstruction from long-distance travel videos
+  Difficulty Levels: Long-distance travel videos spanning extended spatial and temporal scales
+  Evaluation Method: Itinerary reconstruction task from travel videos
+  Metrics Reported: Itinerary reconstruction accuracy
+  Test Set Size: 200
+  Config: Video + language multimodal evaluation
+  Multi-Turn: false
+  Context Length: Long-form travel video
+  Multi-Modal: true
+  Reproducibility: Not explicitly available
+  SOTA (Best Performance): State-of-the-art MLLMs struggle to achieve high scores on long-distance travel video itineraries
+  Extras: Addresses gap in evaluating MLLMs on long-distance travel videos; current benchmarks focus on indoor/short-range outdoor activities

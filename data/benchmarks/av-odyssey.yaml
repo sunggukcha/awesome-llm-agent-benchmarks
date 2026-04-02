@@ -1,0 +1,14 @@
+- Name: AV-Odyssey
+  Alias: 'AV-Odyssey: Assessing the Comprehensiveness of Multimodal Large Language Models'
+  Src:
+    - https://github.com/AV-Odyssey/AV-Odyssey
+    - https://arxiv.org/abs/2412.02611
+  Task Domain: Audio-visual multimodal evaluation
+  Sub-task: Audio-visual understanding across 7 categories
+  Evaluation Method: Multiple-choice questions (A/B/C/D) with 4 options per question; no human or LLM-assisted evaluation required
+  Metrics Reported: 'Accuracy (0-100%) for Overall and 8 dimensions: Timbre, Tone, Melody, Space, Time, Hallucination, Intricacy, Overall'
+  Test Set Size: 4555
+  Multi-Turn: false
+  Multi-Modal: true
+  Reproducibility: Datasets publicly available on HuggingFace (AV-Odyssey Bench and Deaftest); public leaderboard; all data newly collected and human-annotated
+  Extras: 26 evaluation tasks across 7 categories (Timbre, Tone, Melody, Space, Time, Hallucination, Intricacy); includes Deaftest with 2 basic subtasks; reveals GPT-4o and Gemini 1.5 Pro struggle with basic audio perception; 18 models evaluated; each problem includes text, image, and audio components

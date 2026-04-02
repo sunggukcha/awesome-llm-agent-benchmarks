@@ -1,0 +1,23 @@
+- Name: MMLU
+  Alias: Measuring Massive Multitask Language Understanding
+  Src:
+    - https://github.com/hendrycks/test
+    - https://huggingface.co/datasets/cais/mmlu
+  Paper: https://arxiv.org/abs/2009.03300
+  Date: "2020-09-07"
+  Task Domain: Knowledge
+  Sub-task: Multi-task language understanding across 57 subjects (humanities, social sciences, STEM, and other)
+  Difficulty Levels: Various (high school to professional level)
+  Evaluation Method: Multiple-choice question answering (4 options: A, B, C, D)
+  Metrics Reported: Accuracy
+  Test Set Size: 14042
+  Config: ""
+  Multi-Turn: false
+  Context Length: ""
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High (open-source, HuggingFace dataset, MIT license)
+  Used by:
+    - Research Community
+    - AI Development Community
+  Extras: 57 subjects covering diverse academic and professional domains; requires extensive world knowledge and problem solving ability; models typically perform near random chance on initial release; GPT-3 improved ~20 percentage points over random chance; ICLR 2021 publication

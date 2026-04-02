@@ -1,0 +1,18 @@
+- Name: FrontierMath
+  Alias: FrontierMath Benchmark
+  Src:
+    - https://epochai.org
+  Date: "2024"
+  Task Domain: STEM & Reasoning
+  Sub-task: Mathematical reasoning (competition and research-level mathematics)
+  Difficulty Levels: Tier 1-4 (Tier 4 is most advanced, requiring specialized mathematical knowledge)
+  Evaluation Method: Answer matching with expert verification; problems require formal mathematical reasoning
+  Metrics Reported: Accuracy (percentage of correctly solved problems)
+  Multi-Turn: false
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High (problems publicly available with formal verification in Lean 4)
+  Used by:
+    - Epoch AI
+    - LLM evaluation research community
+  Extras: Designed to evaluate frontier-level mathematical reasoning in LLMs; problems span multiple mathematical domains including algebra, analysis, number theory, and geometry; sample set problems have been formally verified in Lean 4; created by Epoch AI as a benchmark for testing advanced mathematical problem-solving capabilities

@@ -1,0 +1,15 @@
+- Name: VisualWebArena
+  Alias: 'VisualWebArena: A Benchmark for Multimodal LLM Agents on Realistic Visual Web Tasks'
+  Src:
+    - https://github.com/web-arena-x/visualwebarena
+    - https://arxiv.org/abs/2401.13649
+  Task Domain: Visual web browsing
+  Sub-task: Web navigation with visual understanding
+  Evaluation Method: Execution-based evaluation using standalone Docker environments; agents interact via Playwright and are evaluated on task completion vs human trajectories
+  Metrics Reported: Task success rate (human baseline ~89% on 233 tasks)
+  Test Set Size: 910
+  Multi-Turn: true
+  Context Length: Screenshot-based with Set-of-Mark (SoM) visual grounding; configurable max_steps
+  Multi-Modal: true
+  Reproducibility: High - pre-built Amazon Machine Image, Docker environments, config auto-generation, prepare.sh for cookies
+  Extras: Uses Playwright for browser automation; evaluates on 4 real-world website categories (classifieds, shopping, Reddit, Wikipedia); supports GPT-4V and Gemini models; Set-of-Mark visual grounding annotations; 92.7% Python code base

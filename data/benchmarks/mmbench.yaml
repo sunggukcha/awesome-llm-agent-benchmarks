@@ -1,0 +1,23 @@
+- Name: MMBench
+  Alias: Is Your Multi-modal Model an All-around Player?
+  Src:
+    - https://github.com/open-compass/MMBench
+    - https://arxiv.org/abs/2307.06281
+  Paper: https://arxiv.org/abs/2307.06281
+  Date: "2023-10-03"
+  Task Domain: Multimodal Understanding
+  Sub-task: Vision-Language understanding across 20 ability dimensions
+  Evaluation Method: Circular Evaluation Strategy: For N-option questions, runs N inference passes with circular shifting of choices; only counts as correct if VLM succeeds in all N passes. LLM-based choice extractors using ChatGPT for free-form VLM output extraction (success rate >99.9%).
+  Metrics Reported: Top-1 accuracy under Circular Evaluation (typically 10-20% lower than standard 1-pass evaluation)
+  Test Set Size: 2974
+  Config: ""
+  Multi-Turn: false
+  Context Length: ""
+  Multi-Language: English and Chinese (MMBench-EN, MMBench-CN, CCBench)
+  Multi-Modal: true
+  Reproducibility: High (open source with official evaluation toolkit VLMEvalKit; submission portal at mmbench.opencompass.org.cn)
+  SOTA (Best Performance): Not publicly reported; requires submission to official evaluation portal
+  Used by:
+    - OpenCompass
+    - VLMEvalKit
+  Extras: 20 ability dimensions across 3 hierarchical levels (L-1: Perception and Reasoning; L-2: Coarse/Fine-grained Single-instance/Cross-instance Perception; Attribute/Relation/Logic Reasoning). Published at ECCV 2024. Test set splits: MMBench-Dev (1164 questions), MMBench-Test (1784 questions), CCBench (510 Chinese culture questions).

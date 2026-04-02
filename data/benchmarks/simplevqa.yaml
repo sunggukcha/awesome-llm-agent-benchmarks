@@ -1,0 +1,24 @@
+# SimpleVQA Benchmark
+# Multimodal Factuality Evaluation for Multimodal Large Language Models
+
+- Name: "SimpleVQA"
+  Alias: ""
+  Src:
+    - "https://github.com/SimpleVQA/SimpleVQA"
+    - "https://arxiv.org/abs/2502.13059"
+    - "https://huggingface.co/datasets/m-a-p/SimpleVQA"
+    - "https://SimpleVQA.github.io/leaderboard.html"
+  Task Domain: "Visual Question Answering"
+  Sub-task: "Multimodal Factuality Evaluation"
+  Evaluation Method: "LLM-as-a-judge scoring using GPT-4o with automatic evaluation for short-answer Q&A"
+  Metrics Reported: "Correct (CO), Not Attempted (NA), Incorrect (IN), Correct Given Attempted (CGA), F-score"
+  Test Set Size: 2025
+  Config: ""
+  Multi-Turn: false
+  Context Length: ""
+  Multi-Language: "Yes (English, Chinese)"
+  Multi-Modal: true
+  Reproducibility: "Code available on GitHub (Apache-2.0), dataset on HuggingFace, evaluation scripts provided"
+  Used by:
+    - ""
+  Extras: "9 task categories: Logic & Science, Object Identification, Time & Event, Person & Emotion, Location & Building, Text Processing, Quantity & Position, Art & Culture, Object Attributes. 9 topic domains covering Literature, History, Science, Technology, Media, Art, etc. 18 multimodal LLMs and 8 text-only LLMs evaluated. Paper: arxiv.org/abs/2502.13059"

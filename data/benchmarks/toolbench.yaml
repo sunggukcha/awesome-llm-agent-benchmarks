@@ -1,0 +1,13 @@
+- Name: ToolBench
+  Alias: ToolLLM
+  Src:
+    - https://arxiv.org/abs/2307.16789
+    - https://github.com/OpenBMB/ToolBench
+  Paper: https://arxiv.org/abs/2307.16789
+  Date: "2023-07-31"
+  Config: 49 categories, 16,464 real-world RESTful APIs from RapidAPI Hub
+  Multi-Turn: false
+  Multi-Modal: false
+  Reproducibility: Publicly available dataset and code
+  SOTA (Best Performance): 'GPT-4 + DFSDT: 79.5% Pass Rate (I2-Inst category), 70.4% Win Rate'
+  Extras: Three-stage data construction process using ChatGPT; includes API retrieval component; 126K+ instances, 469K+ real API calls; human agreement 87.1% (pass rate) and 80.3% (win rate)

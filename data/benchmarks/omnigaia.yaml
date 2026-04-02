@@ -1,0 +1,21 @@
+- Name: OmniGAIA
+  Alias: OmniGAIA
+  Src:
+    - https://github.com/RUC-NLPIR/OmniGAIA
+    - https://huggingface.co/datasets/RUC-NLPIR/OmniGAIA
+    - https://arxiv.org/abs/2602.22897
+  Date: "2026"
+  Task Domain: Agent (tool use)
+  Sub-task: Multi-modal agent reasoning with external tools (Web Search, Page Browser, Code Executor)
+  Evaluation Method: Multi-step tool use with video/audio/image inputs; Exact Match and LLM Equivalence scoring via DeepSeek-V3 judge
+  Metrics Reported: EM Score (Exact Match), LLM Equal Score, Average tool calls, Non-empty answer ratio
+  Test Set Size: 360 QA pairs
+  Config: ""
+  Multi-Turn: true
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: true
+  Reproducibility: High - Fully open-source with conda env, model serving configs (vLLM/SGLang), MIT/Apache 2.0 license
+  Used by:
+    - Open Source Community
+  Extras: 10+ domains (Geography, History, Tech, Sports, Arts, Movies, Science, Finance, Food); median video 242.2s, audio 197.0s; 98.6% tasks require web search, 74.4% require code execution

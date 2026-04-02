@@ -1,0 +1,22 @@
+- Name: MathBench
+  Alias: Comprehensive Multi-Level Difficulty Mathematics Evaluation Dataset
+  Src:
+    - https://github.com/open-compass/MathBench
+    - https://huggingface.co/datasets?search=mathbench
+  Paper: https://arxiv.org/abs/2405.12209
+  Date: "2024-03-14"
+  Task Domain: Math/Reasoning
+  Sub-task: Multi-level mathematics evaluation (arithmetic to college)
+  Evaluation Method: Zero-shot CoT for multiple-choice; few-shot (8) CoT for textual questions; Circular Evaluation (CE-4)
+  Metrics Reported: Accuracy, Circular Evaluation scores
+  Test Set Size: 3709
+  Multi-Turn: false
+  Context Length: N/A
+  Multi-Language: Bilingual (Chinese and English, except arithmetic which is English only)
+  Multi-Modal: false
+  Reproducibility: High - publicly released with open source code
+  SOTA (Best Performance): 'GPT-4o-2024-05-13: 70.9% (MathBench-A avg), 87.0% (MathBench-T avg)'
+  Used by:
+    - OpenCompass
+    - Various LLM research teams
+  Extras: 'Five difficulty stages: arithmetic, primary, middle school, high school, and college. Two question types: MathBench-A (application) and MathBench-T (theoretical). Circular Evaluation requires consistent answers across multiple option orderings. Released at ACL 2024 Findings.'

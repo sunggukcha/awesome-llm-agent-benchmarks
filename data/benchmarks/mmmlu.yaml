@@ -1,0 +1,21 @@
+- Name: MMMLU
+  Alias: Massive Multilingual Multitask Language Understanding
+  Src:
+    - https://huggingface.co/datasets/openai/MMMLU
+    - https://github.com/openai/simple-evals
+  Paper: https://arxiv.org/abs/2009.03300
+  Date: 2020-09-07 (submitted); ICLR 2021
+  Task Domain: Knowledge
+  Sub-task: Multilingual question answering across 57 subject categories (elementary to professional level)
+  Difficulty Levels: Various (elementary to professional level)
+  Evaluation Method: Multiple-choice question answering (4 options A-D)
+  Metrics Reported: Accuracy
+  Test Set Size: 393176
+  Multi-Turn: false
+  Multi-Language: 15 languages (English, Arabic, Bengali, German, Spanish, French, Hindi, Indonesian, Italian, Japanese, Korean, Portuguese, Swahili, Yoruba, Chinese)
+  Multi-Modal: false
+  Reproducibility: High (open-source, HuggingFace dataset, MIT license)
+  Used by:
+    - Research Community
+    - AI Developers
+  Extras: Translates the MMLU test set (57 subjects) into 14 additional languages using professional human translators; covers diverse domains including law, physics, history, computer science, and more; designed to improve multilingual AI capabilities especially for low-resource languages such as Yoruba and Swahili

@@ -1,0 +1,18 @@
+- Name: BFCL
+  Alias: Berkeley Function Calling Leaderboard
+  Src:
+    - https://github.com/ShishirPatil/gorilla/tree/main/berkeley-function-call-leaderboard
+    - https://gorilla.cs.berkeley.edu/leaderboard.html
+  Paper: Patil et al., 2025, ICML
+  Date: "2025-12-16"
+  Task Domain: Function Calling / Tool Use
+  Sub-task: Multi-turn function calling, AST-based evaluation, format sensitivity
+  Evaluation Method: AST-based evaluation metric for function calling accuracy
+  Metrics Reported: Overall Accuracy, Cost, Latency, Format Sensitivity
+  Multi-Turn: true
+  Multi-Modal: false
+  Reproducibility: High (open source, Apache 2.0)
+  SOTA (Best Performance): See leaderboard at gorilla.cs.berkeley.edu/leaderboard.html
+  Used by:
+    - LLM Function Calling Evaluation Community
+  Extras: BFCL V4 includes multi-turn, agentic web search, and format sensitivity tests. ICML 2025.

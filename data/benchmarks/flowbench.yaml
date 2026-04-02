@@ -1,0 +1,19 @@
+- Name: FlowBench
+  Alias: 'FlowBench: Revisiting and Benchmarking Workflow-Guided Planning for LLM-based Agents'
+  Src:
+    - https://github.com/Justherozen/FlowBench
+    - https://arxiv.org/abs/2406.14884
+  Paper: https://arxiv.org/abs/2406.14884
+  Date: "2024-06-21"
+  Task Domain: General Agent
+  Sub-task: Workflow-Guided Planning
+  Difficulty Levels: Single-scenario, Cross-scenario
+  Evaluation Method: Multi-tiered evaluation framework assessing how well LLMs utilize workflow knowledge. Tool invocation metrics (Precision, Recall, F1) require correct tool name AND all required parameters. Response quality scored 0-10 on correctness, helpfulness, and humanness. Session-level metrics include Success rate (all goals achieved) and Task progress (% of goals completed)
+  Metrics Reported: Precision, Recall, F1-score (tool invocation), Preference scoring (0-10), Success rate, Task progress (%), Node prediction accuracy
+  Test Set Size: 536
+  Multi-Turn: true
+  Multi-Modal: false
+  Reproducibility: Code and data open-sourced
+  Used by:
+    - ""
+  Extras: 'EMNLP 2024. 6 domains (Customer Service, Personal Assistant, E-tailing Recommendation, Travel & Transportation, Logistics Solutions, Robotic Process Automation), 22 roles, 51 scenarios. Knowledge formats: text, code, flowchart. 335 single-scenario sessions (3,094 turns) and 201 cross-scenario sessions (2,219 turns). Key finding: even GPT-4o struggles with challenging scenarios. Authors: Ruixuan Xiao, Wentao Ma, Ke Wang, Yuchuan Wu, Junbo Zhao, Haobo Wang, Fei Huang, Yongbin Li'

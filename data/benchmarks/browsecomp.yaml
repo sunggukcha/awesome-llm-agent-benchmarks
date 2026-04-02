@@ -1,0 +1,11 @@
+- Name: BrowseComp
+  Alias: 'BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents'
+  Src:
+    - https://arxiv.org/abs/2504.12516
+    - https://github.com/your-username/BrowseComp
+  Paper: https://arxiv.org/abs/2504.12516
+  Date: "2025"
+  Multi-Turn: false
+  Multi-Modal: false
+  Reproducibility: High
+  Extras: 1,266 questions requiring persistent web navigation to find hard-to-find information. Simple and easy-to-use benchmark with short verifiable reference answers.

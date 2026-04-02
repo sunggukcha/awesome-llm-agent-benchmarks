@@ -1,0 +1,19 @@
+- Name: ARMBench-VL
+  Alias: Agentic Reward Model Benchmark for Vision-Language
+  Src:
+    - https://github.com/InternLM/ARM-Thinker
+    - https://arxiv.org/abs/2512.05111
+  Paper: https://arxiv.org/abs/2512.05111
+  Date: 2025-12
+  Task Domain: Agentic Reward Modeling
+  Sub-task: 'Three evaluation dimensions: (1) Fine-grained visual grounding with image-level tools, (2) Multi-page document understanding with retrieval tools, (3) Instruction following with text-level verification'
+  Evaluation Method: Tool-use based verification where models autonomously invoke external tools (image cropping, doc page retrieval) to ground judgments in verifiable evidence rather than passive scoring
+  Metrics Reported: Not publicly specified
+  Config: Python, HuggingFace AutoModelForCausalLM support
+  Multi-Turn: true
+  Multi-Modal: true
+  Reproducibility: Medium - code and model available on GitHub, CC BY-NC 4.0 license for data
+  Used by:
+    - InternLM
+    - Qwen2.5-VL
+  Extras: Part of ARM-Thinker (CVPR 2026) project. First benchmark for multi-step, evidence-grounded reward models. Evaluates reward models across three task types requiring specialized tool use.

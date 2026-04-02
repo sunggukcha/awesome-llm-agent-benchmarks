@@ -1,0 +1,19 @@
+- Name: MVP-Bench
+  Alias: 'MVP-Bench: Benchmark for Multi-level Visual Perception in Large Vision-Language Models'
+  Src:
+    - https://github.com/GuanzhenLi/MVP-Bench
+    - https://arxiv.org/abs/2410.04345
+  Paper: https://arxiv.org/abs/2410.04345
+  Date: "2024-10-06"
+  Task Domain: Computer Vision / LVLM Evaluation
+  Sub-task: Low-level object recognition, high-level semantic interpretation (behavior understanding) on natural and synthetic images
+  Difficulty Levels: Varies across low-level vs high-level perception tasks
+  Evaluation Method: Accuracy on Yes/No questions across 10 open-source and 2 closed-source LVLMs using natural and synthetic images
+  Metrics Reported: Accuracy (Yes/No question accuracy)
+  Config: Image-based LVLM evaluation; tests both natural and synthetic images
+  Multi-Turn: false
+  Context Length: Image input
+  Multi-Modal: true
+  Reproducibility: Code and data publicly available on GitHub
+  SOTA (Best Performance): 'GPT-4o: 56% on Yes/No (high-level), 74% (low-level)'
+  Extras: Reveals significant gap between low-level and high-level perception in LVLMs; high-level tasks more challenging

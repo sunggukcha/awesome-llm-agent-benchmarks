@@ -1,0 +1,22 @@
+- Name: "Tool Decathlon"
+  Alias: "Toolathlon"
+  Src:
+    - "https://github.com/hkust-nlp/Toolathlon"
+    - "https://toolathlon.xyz"
+  Paper: "https://arxiv.org/abs/2510.25726"
+  Date: "2025-10-29"
+  Task Domain: "General Agent"
+  Sub-task: "Tool Use and Multi-App Integration"
+  Difficulty Levels: ""
+  Evaluation Method: "Execution-based evaluation with dedicated evaluation scripts. Containerized task isolation (Docker/Podman)"
+  Metrics Reported: "Pass@1, Pass@3, Pass^3, Number of Turns"
+  Test Set Size: 108
+  Config: ""
+  Multi-Turn: true
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: false
+  Reproducibility: "Public evaluation service available; Docker image provided; full setup scripts for deployment; trajectory datasets on HuggingFace (hkust-nlp/Toolathlon-Trajectories)"
+  Used by:
+    - ""
+  Extras: "ICLR 2026. 32 software applications, 604 tools spanning everyday platforms (Google Calendar, Notion) to professional apps (WooCommerce, Kubernetes, BigQuery). Uses MCP (Model Context Protocol) servers. Average ~20 interaction turns per task. Top model: GPT-5.4-xhigh achieves 54.6% Pass@1. Website: toolathlon.xyz"

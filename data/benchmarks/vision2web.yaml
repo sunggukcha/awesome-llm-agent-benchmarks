@@ -1,0 +1,19 @@
+- Name: Vision2Web
+  Alias: 'Vis; Vision2Web: A Hierarchical Benchmark for Visual Website Development with Agent Verification'
+  Src:
+    - https://github.com/zai-org/Vision2Web
+    - https://vision2web-bench.github.io/
+    - https://arxiv.org/abs/2603.26648
+    - https://huggingface.co/datasets/zai-org/Vision2Web
+  Task Domain: Web Development
+  Sub-task: Visual Website Development; UI Generation; Interactive Frontend; Full-Stack Implementation
+  Evaluation Method: Workflow-based agent verification combining GUI agent verifiers for functional correctness and VLM-based judges for visual fidelity. Agents generate executable websites from UI prototypes and requirements, then verified through automated testing.
+  Metrics Reported: Visual Score (VS), Functional Score (FS), Overall Score; broken down by device (Desktop/Tablet/Mobile) and difficulty level (L1/L2/L3)
+  Test Set Size: 193
+  Config: '193 tasks across 16 subcategories in 4 domains (E-Commerce, SaaS, Content, Public Service); 918 prototype images; 1,256 functional test cases; 3 difficulty levels: L1 (100 Static Webpage), L2 (66 Interactive Frontend), L3 (27 Full-Stack)'
+  Multi-Turn: true
+  Multi-Modal: true
+  Reproducibility: Fully reproducible via Docker sandbox; scripts provided for inference, evaluation, and analysis
+  Used by:
+    - ""
+  Extras: Hierarchical benchmark for visual website development spanning static UI-to-code generation (L1), interactive multi-page frontend reproduction (L2), and long-horizon full-stack website development (L3); VLM judge uses Gemini-3.1-pro-preview; GUI agent uses GLM-4.6V

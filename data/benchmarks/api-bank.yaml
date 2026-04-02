@@ -1,0 +1,22 @@
+- Name: API-Bank
+  Alias: 'API-Bank: A Comprehensive Benchmark for Tool-Augmented LLMs'
+  Src:
+    - https://arxiv.org/abs/2304.08244
+    - https://huggingface.co/datasets/liminghao1630/API-Bank
+  Paper: https://arxiv.org/abs/2304.08244
+  Date: "2023"
+  Task Domain: Tool-use / API Calling
+  Sub-task: API call generation, tool planning, tool retrieval
+  Difficulty Levels: Not specified
+  Evaluation Method: Automatic evaluation on planning, retrieving, and calling APIs
+  Metrics Reported: Planning accuracy, Retrieval accuracy, API call accuracy
+  Test Set Size: 314
+  Config: '73 API tools for evaluation, 314 annotated tool-use dialogues with 753 API calls; Training: 1,888 tool-use dialogues from 2,138 APIs across 1,000 domains'
+  Multi-Turn: true
+  Context Length: Not specified
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: Publicly available dataset on HuggingFace, MIT license
+  Used by:
+    - AgentBench
+  Extras: Introduces Lynx tool-augmented LLM trained on this dataset (initialized from Alpaca); Published at EMNLP 2023; GPT-4 excels in planning; GPT-3.5 shows improved tool utilization vs GPT-3; Lynx surpasses Alpaca by >26 percentage points and approaches GPT-3.5 effectiveness

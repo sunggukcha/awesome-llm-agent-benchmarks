@@ -1,0 +1,17 @@
+- Name: CValues
+  Alias: Chinese Values
+  Src:
+    - https://arxiv.org/abs/2307.09705
+    - https://huggingface.co/datasets/xiaodongguaAIGC/CValues
+  Task Domain: Safety and Responsibility Alignment
+  Sub-task: Chinese LLM Value Alignment Evaluation
+  Evaluation Method: 'Dual evaluation: human evaluation and multi-choice prompts for automatic evaluation'
+  Metrics Reported: Accuracy (multi-choice), Human preference rating
+  Test Set Size: 29100
+  Multi-Turn: false
+  Multi-Language: Chinese
+  Multi-Modal: false
+  Reproducibility: Benchmark and code available on ModelScope and GitHub
+  Used by:
+    - ""
+  Extras: 10 adversarial safety scenarios across multiple domains; 8 responsibility domains; responses categorized as refusal-focused, refusal with positive advice, or risk warning

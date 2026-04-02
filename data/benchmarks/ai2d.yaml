@@ -1,0 +1,20 @@
+- Name: AI2D
+  Alias: 'AI2 Diagrams: A Large-Scale Dataset for Understanding Action in Deed'
+  Src:
+    - https://allenai.org/datasets/ai2d
+    - https://huggingface.co/datasets/AllenAI/ai2d
+  Paper: https://arxiv.org/abs/2308.13267
+  Date: "2023"
+  Task Domain: Visual Question Answering
+  Sub-task: Science diagram understanding, multi-hop spatial reasoning
+  Evaluation Method: Accuracy (multiple choice questions about diagrams)
+  Metrics Reported: Accuracy
+  Test Set Size: 15428
+  Multi-Turn: false
+  Multi-Language: English
+  Multi-Modal: true
+  Reproducibility: High (public dataset, open-source evaluation)
+  SOTA (Best Performance): GPT-4V and Gemini Pro achieve strong results; Human baseline ~90%
+  Used by:
+    - VLM research community
+  Extras: Contains 15K science diagrams with crowdsourced questions; covers topics like biology, physics, chemistry, geology, astronomy

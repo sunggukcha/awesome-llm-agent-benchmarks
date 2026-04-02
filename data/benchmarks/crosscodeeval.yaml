@@ -1,0 +1,11 @@
+- Name: CrossCodeEval
+  Alias: 'CrossCodeEval: A Diverse and Multilingual Benchmark for Cross-File Code Completion'
+  Src:
+    - https://github.com/amazon-science/cceval
+    - https://arxiv.org/abs/2310.11248
+  Paper: https://arxiv.org/abs/2310.11248
+  Date: 2023-10
+  Multi-Turn: false
+  Multi-Modal: false
+  Reproducibility: Requires conda Python 3.10+, build tree-sitter parsers (bash scripts/build_treesitter.sh), uncompress data (tar -xvJf data/crosscodeeval_data.tar.xz), pip install -r requirements.txt; Apache 2.0 license
+  Extras: NeurIPS 2023 (Datasets and Benchmarks Track); supports 4 languages (Python, Java, TypeScript, C#); tests cross-file contextual understanding; supports multiple retrieval methods (BM25, UniXCoder, OpenAI Ada); evaluates code completion models requiring cross-file context

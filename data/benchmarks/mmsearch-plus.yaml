@@ -1,0 +1,23 @@
+- Name: MMSearch-Plus
+  Alias: MMSearch-Plus (Benchmarking Provenance-Aware Search for Multimodal Browsing Agents)
+  Src:
+    - https://github.com/mmsearch-plus/MMSearch-Plus
+    - https://mmsearch-plus.github.io/
+    - https://arxiv.org/abs/2508.21475
+    - https://huggingface.co/datasets/Cie1/MMSearch-Plus
+    - https://mmsearch-plus.github.io/#leaderboard
+  Task Domain: Multimodal Browsing Agents
+  Sub-task: Fine-grained visual reasoning, Spatial/temporal extrapolation, Provenance verification, Cross-modal information integration
+  Evaluation Method: Tool-augmented agentic framework with multiple modes: (1) Without Search - internal knowledge VQA only, (2) Image Search - combined with image search results, (3) Full Rollout - tool-augmented browsing agent with text/image search and zoom-in tools, (4) Full Rollout + SoM - with Set-of-Mark visual annotations. End-to-end accuracy measurement.
+  Metrics Reported: Accuracy (end-to-end), F1 Score (token-level overlap, max across valid answers), Exact Match (binary after normalization, max across valid answers)
+  Test Set Size: 311
+  Config: ""
+  Multi-Turn: true
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: true
+  Reproducibility: High - code on GitHub, data on HuggingFace, integrated in lmms-eval, paper on arXiv (ICLR 2026)
+  Used by:
+    - lmms-eval
+    - Vision-DeepResearch
+  Extras: MMSearch-Plus requires genuine multimodal reasoning with vision-in-the-loop verification. Tasks cannot be solved without visual understanding - models must extract fine-grained visual cues through iterative image-text retrieval to find out-of-image facts (events, dates, venues). Best accuracy achieved by o3 with full rollout is 36.0%. SoM (Set-of-Mark) integration provides consistent gains up to +3.9 points. Categories: Geography, Sports, Academia, Film/TV, Technology, Games, Vlogs, Music. Difficulty levels: Easy and Hard.

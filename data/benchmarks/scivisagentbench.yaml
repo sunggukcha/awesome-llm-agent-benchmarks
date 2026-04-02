@@ -1,0 +1,13 @@
+- Name: SciVisAgentBench
+  Alias: SciVisor
+  Src:
+    - https://github.com/KuangshiAi/SciVisAgentBench
+    - https://arxiv.org/abs/2603.29139
+    - https://scivisagentbench.github.io/
+  Paper: https://arxiv.org/abs/2603.29139
+  Date: "2026-03-31"
+  Config: YAML-based test cases compatible with promptfoo
+  Multi-Turn: false
+  Multi-Modal: false
+  Reproducibility: High - YAML-based test case definitions, conda environment configurations, detailed installation instructions, CC BY 4.0 license
+  Extras: 'Supports 5 agents (ParaView-MCP, bioimage-agent, ChatVis, GMX-VMD-MCP, TopoPilot2); 14 visualization operation types totaling 296 operations; 108 tasks across domains including biology (33), physics (24), medical science (12), mathematics (9), earth system science (5), astronomy (4), chemistry (3); difficulty levels: Level-0 (basic actions) and Level-1 (workflow tasks); multi-viewpoint analysis (diagonal, front, side views); validity study with 12 SciVis experts'

@@ -1,0 +1,21 @@
+- Name: AV-SpeakerBench
+  Alias: AV-SpeakerBench
+  Src:
+    - https://github.com/plnguyen2908/AV-SpeakerBench
+    - https://huggingface.co/datasets/plnguyen2908/AV-SpeakerBench
+    - https://arxiv.org/abs/2512.02231
+  Date: "2026"
+  Task Domain: Text Query QA
+  Sub-task: Speaker-centric reasoning, Speech understanding, Audio-visual alignment
+  Evaluation Method: Multiple-choice questions (A/B/C/D) with video-only, audio-only, or combined audiovisual input via lmms-eval framework
+  Metrics Reported: Accuracy
+  Test Set Size: 3212
+  Config: ""
+  Multi-Turn: false
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: true
+  Reproducibility: High - Code + data provided, CC BY-NC 4.0 license
+  Used by:
+    - CVPR 2026 Community
+  Extras: 11 task categories (speaker detection/recognition/counting, speech duration/rate/pitch/intensity, etc.); human baseline 93.74% overall accuracy

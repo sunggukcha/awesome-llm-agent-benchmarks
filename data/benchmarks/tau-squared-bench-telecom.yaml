@@ -1,0 +1,19 @@
+- Name: tau-squared-bench-telecom
+  Alias: τ²-Bench, Tau-2 Bench, tau squared bench, tau2-bench
+  Src:
+    - https://github.com/sierra-research/tau2-bench
+    - https://arxiv.org/abs/2506.07982
+  Paper: https://arxiv.org/abs/2506.07982
+  Date: "2025-06-09"
+  Task Domain: Telecom / Technical Support
+  Sub-task: Dual-control conversational AI, multi-turn dialogue
+  Evaluation Method: Dual-control environment where both AI agent and user use tools to interact with a shared dynamic environment modeled as a Dec-POMDP. Tests agents abilities to guide users through technical troubleshooting. All evaluations conducted independently by Artificial Analysis.
+  Metrics Reported: Success rate as percentages (e.g., GLM-4.7-Flash scores 98.8%), covering success criteria like mobile data functionality, internet speed, data refueling accuracy.
+  Config: Python 3.12+, telecom domain
+  Multi-Turn: true
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: uv sync; run with tau2 run --domain telecom
+  Used by:
+    - Artificial Analysis
+  Extras: Covers mobile data issues, No Service problems, and MMS issues while abroad. Tests problem-solving and communication skills through multi-step troubleshooting requiring both user actions and agent actions. Fine-grained analysis separating reasoning errors from communication/coordination errors.

@@ -1,0 +1,22 @@
+- Name: ARC
+  Alias: AI2 Reasoning Challenge
+  Src:
+    - https://allenai.org/data/arc
+    - https://huggingface.co/datasets/allenai/ai2_arc
+    - https://github.com/allenai/ARC
+  Paper: https://arxiv.org/abs/1803.05457
+  Date: "2018"
+  Task Domain: Question Answering
+  Sub-task: Multiple-choice science question answering across diverse science topics
+  Evaluation Method: Multiple-choice QA with 4 options (A-D); accuracy evaluation
+  Metrics Reported: Accuracy
+  Test Set Size: 1172
+  Multi-Turn: false
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High (open dataset on HuggingFace, CC BY-SA 4.0 license)
+  Used by:
+    - AI2
+    - Google Research
+    - Various LLM teams
+  Extras: Contains ARC-Challenge (1,172 hard questions) and ARC-Easy (2,376 questions); Challenge set only includes questions answered incorrectly by both retrieval-based and co-occurrence algorithms; accompanied by corpus of 14M+ science sentences

@@ -1,0 +1,23 @@
+- Name: IFEval
+  Alias: IFEval (Instruction-Following Evaluation)
+  Src:
+    - https://github.com/google-research/google-research/tree/master/instruction_following_eval
+    - https://huggingface.co/datasets/google/IFEval
+  Paper: https://arxiv.org/abs/2311.07911
+  Date: 2023-11
+  Task Domain: Instruction Following
+  Sub-task: Verifiable instruction following with constraint checking
+  Difficulty Levels: Medium to Hard
+  Evaluation Method: Strict/Loose evaluation using verifiable instructions (Python-based evaluation checking if constraints are met)
+  Metrics Reported: Prompt-level accuracy (fraction of prompts where ALL instructions are followed), Instruction-level accuracy (fraction of individual instructions followed)
+  Test Set Size: ~500 prompts (25 types of verifiable instructions)
+  Config: ""
+  Multi-Turn: false
+  Context Length: N/A
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High (deterministic verifiable criteria)
+  Used by:
+    - Open LLM Leaderboard
+    - Google Research
+  Extras: The benchmark uses strict and loose evaluation modes - strict mode checks if response is non-empty and all instruction checks pass; loose mode provides upper bound using 8 response variations. Supports 25 types of verifiable constraints (format, length, content, style).

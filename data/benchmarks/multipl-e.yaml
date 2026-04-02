@@ -1,0 +1,24 @@
+- Name: MultiPL-E
+  Alias: "Multi-Programming Language Evaluation of Large Language Models of Code"
+  Src:
+    - https://github.com/nuprl/MultiPL-E
+    - https://huggingface.co/datasets/nuprl/MultiPL-E
+  Paper: https://ieeexplore.ieee.org/abstract/document/10103177
+  Date: "2023"
+  Task Domain: Code
+  Sub-task: "Multilingual code generation - translates Python benchmarks (HumanEval, MBPP) to 18+ programming languages"
+  Difficulty Levels: "Based on original benchmarks (HumanEval: 164 problems, MBPP: 974 problems)"
+  Evaluation Method: "Unit test execution with pass@k metric (pass@1, pass@10, pass@100)"
+  Metrics Reported: "pass@1, pass@10, pass@100"
+  Test Set Size: "~1138 problems (164 HumanEval + 974 MBPP) translated to multiple languages"
+  Config: ""
+  Multi-Turn: false
+  Context Length: ""
+  Multi-Language: "C++, Java, C#, D, Dart, Elixir, Go, Haskell, Clojure, Ruby, Racket, Shell, TypeScript, Swift, Scala, JavaScript, Lua, OCaml, PHP, Perl, R, Julia, Lean, Dafny, Ada (24+ languages)"
+  Multi-Modal: false
+  Reproducibility: "High (open-source with Docker/Podman execution containers; HuggingFace dataset available)"
+  SOTA: ""
+  Used by:
+    - BigCode (Code Generation LM Harness)
+    - Research Community
+  Extras: "Part of the BigCode ecosystem; translates unit test-driven code generation benchmarks from Python to multiple languages; supports execution via Docker/Podman containers for reproducible evaluation"

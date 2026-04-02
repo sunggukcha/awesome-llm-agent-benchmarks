@@ -1,0 +1,22 @@
+- Name: SuperGPQA
+  Alias: SuperGPQA (Graduate-Level Professional Knowledge Question Answering Benchmark)
+  Src:
+    - https://github.com/SuperGPQA/SuperGPQA
+    - https://huggingface.co/datasets/Yebawa/SuperGPQA
+  Paper: https://arxiv.org/abs/2502.14739
+  Date: 2025-02
+  Task Domain: Knowledge
+  Sub-task: Graduate-level professional knowledge and reasoning across disciplines
+  Difficulty Levels: Easy, Middle, Hard (difficulty breakdowns available)
+  Evaluation Method: Human-LLM collaborative filtering with 80+ expert annotators; supports zero-shot and five-shot evaluation modes
+  Metrics Reported: Overall accuracy (sample-level, subfield-level, field-level, discipline-level), difficulty-based accuracy breakdowns
+  Test Set Size: 26529
+  Config: ""
+  Multi-Turn: false
+  Context Length: ""
+  Multi-Language: English (assumed based on content)
+  Multi-Modal: false
+  Reproducibility: High (open-source, ODC-BY license)
+  Used by:
+    - Research Community
+  Extras: Contains 26,529 questions across 285 graduate disciplines organized into 13 major fields including Science (9,838), Engineering (7,892), Medicine (2,755), Literature & Arts (1,676), Economics (873); designed to evaluate graduate-level knowledge and reasoning capabilities of LLMs; best result DeepSeek-R1 achieved 61.82% accuracy

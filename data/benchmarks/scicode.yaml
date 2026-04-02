@@ -1,0 +1,22 @@
+- Name: SciCode
+  Alias: A Scientist-Curated Scientific Coding Benchmark
+  Src:
+    - https://github.com/scicode-bench/SciCode
+    - https://arxiv.org/abs/2407.13168
+    - https://scicode-bench.github.io/
+    - https://huggingface.co/datasets/SciCode1/SciCode
+  Paper: https://arxiv.org/abs/2407.13168
+  Date: "2024-07-17"
+  Task Domain: Scientific research coding across natural sciences
+  Sub-task: 338 sub-tasks from 80 authentic laboratory problems across 16 scientific disciplines
+  Evaluation Method: Zero-shot prompts with gold-standard solutions and scientist-annotated test cases; pass/fail based on code correctness when executed against test cases
+  Metrics Reported: Pass/fail (code correctness against test cases)
+  Test Set Size: 338
+  Multi-Turn: false
+  Multi-Language: Python
+  Multi-Modal: false
+  Reproducibility: '3 rounds of validation: in-domain scientists, out-of-domain scientists, and GPT-4; gold-standard solutions and test cases provided'
+  SOTA (Best Performance): Gemini 3.1 Pro Preview (58.9%), GPT-5.4 (56.6%), Gemini 3 Pro Preview (56.1%); Claude3.5-Sonnet achieved 4.6% in most realistic zero-shot setting
+  Used by:
+    - artificialanalysis.ai
+  Extras: 'Covers 5 domains with 16 subfields: Mathematics (Numerical Linear Algebra, Computational Mechanics, Computational Finance), Physics (Condensed Matter, Optics, Quantum Information/Computing, Computational Physics, Astrophysics, Particle Physics), Chemistry (Quantum Chemistry, Computational Chemistry), Biology (Ecology, Biochemistry, Genetics), Material Science (Semiconductor Materials, Molecular Modeling). Problems factorize into multiple sub-problems, each involving knowledge recall, reasoning, and code synthesis.'

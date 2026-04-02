@@ -1,0 +1,23 @@
+- Name: GPQA Diamond
+  Alias: Graduate-Level Google-Proof Q&A Diamond
+  Src:
+    - https://huggingface.co/datasets/hendrydong/gpqa_diamond
+    - https://huggingface.co/datasets/Idavidrein/gpqa
+  Paper: https://arxiv.org/abs/2311.12022
+  Date: 2024
+  Task Domain: STEM & Reasoning
+  Sub-task: Graduate-level science question answering
+  Difficulty Levels: Expert (graduate-level)
+  Evaluation Method: Multiple choice with expert-verified answers
+  Metrics Reported: Accuracy
+  Test Set Size: 198
+  Config: ""
+  Multi-Turn: false
+  Context Length: N/A
+  Multi-Language: English only
+  Multi-Modal: false
+  Reproducibility: High
+  Used by:
+    - BenchmarkAggregator
+    - LLM research teams
+  Extras: Diamond subset of GPQA curated for LLM/agent evaluation. Contains the hardest graduate-level questions from Physics, Chemistry, and Biology. Questions designed to be resistant to training data contamination and web search.

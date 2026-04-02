@@ -1,0 +1,32 @@
+- Name: M3GIA
+  Alias: M3GIA
+  Src:
+    - https://arxiv.org/abs/2406.05343
+    - https://github.com/apple/axlearn/tree/main/docs/research/mmau
+  Paper: https://arxiv.org/abs/2406.05343
+  Date: "2024-06-08"
+  Task Domain: LLM Agent Evaluation
+  Sub-task: 'Five cognitive factors: Comprehension-Knowledge (Gc), Quantitative Knowledge (Gq), Reading and Writing (Grw), Fluid Reasoning (Gf), Visual-Spatial Processing (Gv). 18 subtasks across common sense, visual-spatial, comprehension, mathematics, and reasoning.'
+  Evaluation Method: Zero-shot evaluation using multiple-choice questions (A/B/C/D format). Human baseline established with 480 participants across 6 languages. Uses Cattell-Horn-Carroll (CHC) cognitive theory to evaluate intelligence beyond task performance.
+  Metrics Reported: Accuracy per cognitive factor (Gc, Gq, Grw, Gf, Gv), Overall accuracy, General Intelligence Ability (GIA) score calculated via Confirmatory Factor Analysis (CFA)
+  Test Set Size: 1800
+  Config: Zero-shot setting, no fine-tuning or few-shot demonstrations. NVIDIA A800 GPUs used for evaluation.
+  Multi-Turn: false
+  Multi-Language: English, Chinese, French, Spanish, Portuguese, Korean
+  Multi-Modal: true
+  Reproducibility: Open-source benchmark planned. Human data collected via electronic questionnaires with 80 native participants per language.
+  Used by:
+    - GPT-4o
+    - GPT-4v
+    - Gemini-1.5-Pro
+    - Gemini-Pro
+    - Claude3-Sonnet
+    - Claude3-Haiku
+    - Mini-Gemini
+    - LLaVA
+    - InternVL-chat
+    - Yi-VL
+    - Qwen-VL
+    - CogVLM2
+    - Deepseek-VL
+  Extras: First cognitive-driven benchmark for MLLMs based on CHC theory. Reveals winner-take-all phenomenon indicating general intelligence factor emerges in LLMs. Best MLLM (Gemini-1.5-Pro) achieves 62.4 overall accuracy vs human 76.9. Large gap in Visual-Spatial (Gv) and Fluid Reasoning (Gf) between MLLMs and humans.

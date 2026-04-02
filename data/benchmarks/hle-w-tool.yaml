@@ -1,0 +1,22 @@
+- Name: "HLE w/ Tool"
+  Alias: "Humanity's Last Exam With Tools"
+  Src:
+    - "https://github.com/activeloopai/hle_with_tools"
+    - "https://huggingface.co/datasets/cais/hle"
+  Paper: "https://lastexam.ai/paper"
+  Date: "2025"
+  Task Domain: "General Agent"
+  Sub-task: "Multi-Modal Academic Reasoning with Tools"
+  Difficulty Levels: ""
+  Evaluation Method: "Multiple-choice and short-answer questions suitable for automated grading"
+  Metrics Reported: "Accuracy, Calibration Error"
+  Test Set Size: 2500
+  Config: ""
+  Multi-Turn: false
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: true
+  Reproducibility: "Open-source GitHub repository with setup instructions; smoke test commands and benchmark scripts available"
+  Used by:
+    - ""
+  Extras: "Fork of Humanity's Last Exam (HLE) - multi-modal benchmark at the frontier of human knowledge. Multi-modal evaluation across mathematics, humanities, and natural sciences. Includes canary string for filtering from training data. MIT license. Dataset available on HuggingFace at cais/hle."

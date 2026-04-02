@@ -1,0 +1,22 @@
+- Name: C-Eval
+  Alias: C-Eval (Chinese Evaluate)
+  Src:
+    - https://huggingface.co/datasets/ceval/ceval-exam
+  Paper: https://arxiv.org/abs/2304.08177
+  Date: 2023-04
+  Task Domain: Knowledge
+  Sub-task: Chinese language model evaluation across diverse disciplines
+  Difficulty Levels: Various (high school to professional level)
+  Evaluation Method: Multiple-choice question answering (4 options A-D with explanation)
+  Metrics Reported: Accuracy (zero-shot and few-shot evaluations)
+  Test Set Size: 12300
+  Config: ""
+  Multi-Turn: false
+  Context Length: ""
+  Multi-Language: Chinese
+  Multi-Modal: false
+  Reproducibility: High (open-source, HuggingFace dataset)
+  Used by:
+    - Chinese LLM research community
+    - International research community
+  Extras: Contains 52 subjects covering STEM (advanced_mathematics, college_physics, college_programming, computer_architecture, discrete_mathematics, etc.), Medicine (basic_medicine, clinical_medicine, physician, veterinary_medicine), Social Sciences (law, education_science, sociology), Politics/History (mao_zedong_thought, marxism, high_school_politics, modern_chinese_history), and Professional fields (accountant, civil_servant, electrical_engineer, tax_accountant); organized into test/val/dev splits; developed as part of Chinese LLaMA and Alpaca project

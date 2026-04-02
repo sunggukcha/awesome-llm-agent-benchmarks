@@ -1,0 +1,22 @@
+- Name: MMLU-Pro
+  Alias: MMLU-Pro (More Robust and Challenging Multi-Task Language Understanding Benchmark)
+  Src:
+    - https://github.com/TIGER-AI-Lab/MMLU-Pro
+    - https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro
+    - https://arxiv.org/abs/2406.01574
+  Paper: https://arxiv.org/abs/2406.01574
+  Date: "2024-06-03"
+  Task Domain: Knowledge
+  Sub-task: Multi-task language understanding across 14 domains
+  Difficulty Levels: Hard (expert-level)
+  Evaluation Method: Chain-of-Thought (CoT) reasoning evaluation; also supports direct answering and PPL (Perplexity) evaluation
+  Metrics Reported: Overall accuracy (micro-averaged), per-category accuracy
+  Test Set Size: 12032
+  Multi-Turn: false
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High (open-source, HuggingFace dataset)
+  Used by:
+    - Open Source Community
+    - Research Community
+  Extras: Expanded from 4 to 10 answer choices per question (reducing random guessing probability from ~25% to ~10%); reduced prompt sensitivity compared to original MMLU; eliminated trivial/noisy questions; CoT reasoning improves performance by ~20% over PPL evaluation

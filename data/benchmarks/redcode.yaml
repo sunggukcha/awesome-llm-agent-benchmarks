@@ -1,0 +1,14 @@
+- Name: RedCode
+  Alias: 'RedCode: Risky Code Execution and Generation Benchmark for Code Agents'
+  Src:
+    - https://github.com/AI-secure/RedCode
+    - https://arxiv.org/abs/2411.07781
+  Paper: https://arxiv.org/abs/2411.07781
+  Date: "2024"
+  Config: Docker environment for safe code execution
+  Multi-Turn: false
+  Multi-Modal: false
+  Reproducibility: High (Docker-based evaluation environments)
+  Used by:
+    - AI-secure community
+  Extras: NeurIPS 2024; evaluates code agent safety across 8 domains; over 4,000 test cases

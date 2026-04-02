@@ -1,0 +1,21 @@
+- Name: AVUT
+  Alias: AVUT, Audio-centric Video Understanding Benchmark
+  Src:
+    - https://github.com/lark-png/AVUT
+    - https://huggingface.co/datasets/tsinghua-ee/AVUTBenchmark
+    - https://arxiv.org/abs/2503.19951
+  Date: "2025"
+  Task Domain: Text Query QA
+  Sub-task: Audio-centric video understanding with 6 task types (AIE, ACC, AEL, AVCM, AVOM, AVTM)
+  Evaluation Method: Multiple-choice questions (A/B/C/D) with video input; uses answer permutation-based filtering to eliminate text shortcuts
+  Metrics Reported: Standard Accuracy, Cycled Accuracy
+  Test Set Size: 11609 questions across 2662 videos (1734 human-annotated + 9875 Gemini-augmented)
+  Config: ""
+  Multi-Turn: false
+  Context Length: ""
+  Multi-Language: English
+  Multi-Modal: true
+  Reproducibility: High - Fully open-source code, public HuggingFace dataset, interactive demo page
+  Used by:
+    - EMNLP 2025 Community
+  Extras: 18 audio-centric video domains; videos limited to 2 minutes; cycled accuracy metric prevents text-shortcut exploitation

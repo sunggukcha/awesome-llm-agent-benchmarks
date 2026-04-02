@@ -1,0 +1,16 @@
+- Name: Swift-LLM-Benchmark
+  Alias: Benchmark for Testing LLMs on Swift Code Generation
+  Src:
+    - https://github.com/LucyRez/Swift-LLM-Benchmark
+  Task Domain: Code
+  Sub-task: Swift programming language code generation
+  Evaluation Method: Unit test execution - LLMs are given Swift coding prompts and generated code is evaluated for correctness
+  Metrics Reported: Code generation accuracy (pass@k metrics likely)
+  Test Set Size: 50
+  Multi-Turn: false
+  Multi-Language: Swift
+  Multi-Modal: false
+  Reproducibility: Open source - code and evaluation prompts publicly available
+  Used by:
+    - Research Community
+  Extras: Tests LLMs on Swift code generation tasks including sorting, array manipulation, string processing, and data structure operations; supports evaluation of multiple models including GPT and Qwen; outputs timing metrics (t/s) for performance measurement

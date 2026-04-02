@@ -1,0 +1,21 @@
+- Name: IMOAnswerBench
+  Alias: International Mathematical Olympiad Answer Benchmark
+  Src:
+    - https://github.com/llm-math-benchmark/IMOAnswerBench
+  Paper: ""
+  Date: 2024
+  Task Domain: STEM & Reasoning
+  Sub-task: Mathematical proof and solution evaluation
+  Difficulty Levels: Expert (International Mathematical Olympiad level)
+  Evaluation Method: Automated grading of mathematical proofs and answers
+  Metrics Reported: Accuracy, Score
+  Test Set Size: ~200+ problems (historical IMO problems)
+  Config: ""
+  Multi-Turn: false
+  Context Length: N/A
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High
+  Used by:
+    - Math LLM research community
+  Extras: Benchmark for evaluating LLMs on IMO-level mathematical problem solving. Contains historical IMO problems with expert-verified solutions and evaluation criteria.

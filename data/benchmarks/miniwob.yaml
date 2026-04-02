@@ -1,0 +1,21 @@
+- Name: MiniWoB++
+  Alias: 'MiniWoB++: Web Interaction Benchmark'
+  Src:
+    - https://github.com/Farama-Foundation/miniwob-plusplus
+    - https://miniwob.farama.org/
+    - https://arxiv.org/abs/1802.08802
+  Paper: https://arxiv.org/abs/1802.08802
+  Date: "2018-02-26"
+  Task Domain: Web Browser Automation
+  Sub-task: Click-button, enter-text, drag-shapes, email-inbox, use-autocomplete, and 100+ web interaction tasks
+  Difficulty Levels: Varies across 100+ environments, ranging from simple button clicks to complex multi-step workflows
+  Evaluation Method: Automated evaluation using Gymnasium API with Selenium WebDriver; success/failure per episode
+  Metrics Reported: Task success rate
+  Test Set Size: 100
+  Config: Python Gymnasium environment with Selenium WebDriver; JavaScript interface also available
+  Multi-Turn: true
+  Context Length: HTML DOM state
+  Multi-Modal: false
+  Reproducibility: Fully self-hostable via Docker; MIT license; 100+ pre-built environments
+  SOTA (Best Performance): 'Claude-3.5: ~85% on subset'
+  Extras: Extends OpenAI MiniWoB (arXiv:1802.08802); Python interface follows Gymnasium API; widely used for web agent research

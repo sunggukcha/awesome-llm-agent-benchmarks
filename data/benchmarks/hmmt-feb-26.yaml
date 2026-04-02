@@ -1,0 +1,22 @@
+- Name: HMMT February 2026
+  Alias: Harvard-MIT Math Tournament February 2026
+  Src:
+    - https://www.hmmt.org
+  Paper: ""
+  Date: 2026-02
+  Task Domain: STEM & Reasoning
+  Sub-task: Mathematical problem solving (competition math)
+  Difficulty Levels: Intermediate to Advanced (high school math competition)
+  Evaluation Method: Code execution for numerical answers, manual grading for proof-based solutions
+  Metrics Reported: Accuracy, Score
+  Test Set Size: ~40 problems (Guts round: 36 problems, Individual rounds, Team round)
+  Config: ""
+  Multi-Turn: false
+  Context Length: N/A
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High
+  Used by:
+    - HMMT organizers
+    - Math competition research community
+  Extras: HMMT February tournament held at MIT. Attracts nearly 1,000 students globally. Problems cover algebra, geometry, combinatorics, and number theory. Known for challenging problems including the Guts round with rapid-fire problem solving.

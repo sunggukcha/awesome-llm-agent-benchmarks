@@ -1,0 +1,21 @@
+- Name: Omni-Cloze
+  Alias: Omni-Cloze
+  Src:
+    - https://github.com/ddlBoJack/Omni-Captioner
+    - https://huggingface.co/datasets/BoJack/Omni-Cloze
+    - https://arxiv.org/abs/2510.12720
+  Date: "2026"
+  Task Domain: Caption
+  Sub-task: Audio-only, Visual-only, Audio-visual detailed captioning
+  Evaluation Method: Cloze-style multiple-choice proxy task; LLM maps captions to cloze blanks; accuracy computed via compute_acc.py
+  Metrics Reported: Accuracy
+  Test Set Size: 2000 video clips with 70000 fine-grained cloze blanks
+  Config: ""
+  Multi-Turn: false
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: true
+  Reproducibility: Medium - Open-source code and dataset, requires DashScope API for LLM-based evaluation
+  Used by:
+    - ICLR 2026 Community
+  Extras: 9 main domains, 47 sub-categories; unified benchmark for audio-only, visual-only, and audio-visual settings

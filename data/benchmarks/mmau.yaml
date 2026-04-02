@@ -1,0 +1,13 @@
+- Name: MMAU
+  Alias: 'MMAU: A Holistic Benchmark of Agent Capabilities Across Diverse Domains'
+  Src:
+    - https://github.com/apple/axlearn/tree/main/docs/research/mmau
+    - https://arxiv.org/abs/2407.18961
+    - https://huggingface.co/datasets/apple/mmau
+  Paper: https://arxiv.org/abs/2407.18961
+  Date: "2024-07-18"
+  Config: Python 3.10+; uses --eval_set_name, --client_name, --model arguments
+  Multi-Turn: false
+  Multi-Modal: false
+  Reproducibility: Fully open access—dataset on HuggingFace, evaluation scripts public
+  Extras: Evaluates 5 core capabilities (understanding, reasoning, planning, problem-solving, self-correction) in both entangled and disentangled modes; outperforms AgentBench, AgentBoard, PlanBench, MMLU, MMMU; CC BY-SA 4.0 license

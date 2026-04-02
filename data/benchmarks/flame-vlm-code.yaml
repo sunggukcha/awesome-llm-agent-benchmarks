@@ -1,0 +1,24 @@
+- Name: Flame-Code-VLM
+  Alias: Flame, Flame-VLM-Code, Flame-React-Eval
+  Src:
+    - https://github.com/Flame-Code-VLM/Flame-Code-VLM
+    - https://arxiv.org/abs/2503.01619
+    - https://huggingface.co/datasets/Flame-Code-VLM/Flame-Eval-React
+    - https://huggingface.co/Flame-Code-VLM/Flame-Waterfall-React
+    - https://huggingface.co/Flame-Code-VLM/Flame-Additive-React
+    - https://huggingface.co/Flame-Code-VLM/Flame-Evo-React
+    - https://huggingface.co/Flame-Code-VLM/flame_waterfall_7b
+  Task Domain: Front-end Development
+  Sub-task: Image-to-React Code Generation
+  Evaluation Method: pass@k evaluation using cosine similarity of rendered outputs; measures syntactic precision, functional correctness, and visual consistency
+  Metrics Reported: pass@k (k=1,3,5)
+  Test Set Size: 80 samples (Flame-Eval-React)
+  Config: ""
+  Multi-Turn: false
+  Context Length: ""
+  Multi-Language: English
+  Multi-Modal: true
+  Reproducibility: High (fully open-source with code, datasets, trained models, and evaluation scripts available)
+  Used by:
+    - Open Source Community
+  Extras: A multimodal VLM framework for translating UI design mockups into React code. Built with Siglip Vision Encoder and Deepseek coder model. Uses three data synthesis methods (Evolution-Based, Waterfall-Model-Based, Additive Development). The benchmark evaluates image-to-code generation on React components with complexity levels 0-2. Also includes Flame-React-Eval dataset for benchmarking.

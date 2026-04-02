@@ -1,0 +1,24 @@
+- Name: IFBench
+  Alias: IFBench
+  Src:
+    - https://huggingface.co/datasets/THUDM/IFBench
+    - https://huggingface.co/datasets/allenai/IFBench_test
+    - https://huggingface.co/datasets/allenai/IFBench_multi-turn
+  Paper: ""
+  Date: ""
+  Task Domain: Instruction Following
+  Sub-task: Instruction following with various constraint complexity levels
+  Difficulty Levels: Easy, Medium, Hard (based on number of constraints)
+  Evaluation Method: Pass@k metric (typically pass@1)
+  Metrics Reported: Instruction-following accuracy
+  Test Set Size: 300 (single-turn), 3160 (multi-turn variant)
+  Config: ""
+  Multi-Turn: false (single-turn), true (multi-turn variant)
+  Context Length: N/A
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High
+  Used by:
+    - THUDM
+    - AllenAI
+  Extras: IFBench evaluates how well AI assistants follow user instructions with various constraints. The multi-turn variant (IFBench_multi-turn) contains 3160 examples for testing multi-turn instruction following. Original core benchmark has 300 test cases.

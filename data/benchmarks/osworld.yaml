@@ -1,0 +1,21 @@
+- Name: OSWorld
+  Alias: OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments
+  Src:
+    - https://github.com/xlang-ai/OSWorld
+    - https://os-world.github.io
+    - https://arxiv.org/abs/2404.07972
+    - https://huggingface.co/datasets/xlangai/ubuntu_osworld_verified_trajs
+  Task Domain: Real Computer Environments
+  Sub-task: Office applications (LibreOffice Calc/Writer/Impress), Daily applications (Chrome/VLC/Thunderbird), Professional tools (GIMP/VS Code), Multi-app workflows, OS file I/O, Cross-application workflows
+  Evaluation Method: Execution-based evaluation in virtual machines (VMware, VirtualBox, Docker, AWS); screenshot-based observation; action execution via pyautogui
+  Metrics Reported: Task success rate (per-domain and overall), human baseline comparison (72.36%)
+  Test Set Size: 369
+  Config: "--max_steps (15/50/100), --observation_type screenshot"
+  Multi-Turn: true
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: true
+  Reproducibility: High (Docker support, AWS cloud evaluation, pre-downloaded cache files, public evaluation platform with maintainer verification)
+  Used by:
+    - XLang NLP Lab
+  Extras: NeurIPS 2024 benchmark; best model achieves 12.24% vs human 72.36%; supports Ubuntu/Windows/macOS; OSWorld-Verified extension with improved evaluation

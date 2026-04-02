@@ -1,0 +1,21 @@
+- Name: WebArena
+  Alias: 'WebArena: A Realistic Web Environment for Building Autonomous Agents'
+  Src:
+    - https://github.com/web-arena-x/webarena
+    - https://webarena.dev/
+    - https://arxiv.org/abs/2307.13854
+  Paper: https://arxiv.org/abs/2307.13854
+  Date: "2023-07-25"
+  Task Domain: Autonomous Web Agents
+  Sub-task: E-commerce, Social forum discussions, Collaborative software development (GitLab), Content management (CMS), Reddit, Maps, Wikipedia
+  Difficulty Levels: Long-horizon multi-step tasks
+  Evaluation Method: Functional correctness evaluation using ScriptBrowserEnv with accessibility tree observation and ID-based actions
+  Metrics Reported: Task success rate
+  Test Set Size: 812
+  Config: ScriptBrowserEnv with accessibility tree observation, ID-based actions, viewport 1280x720
+  Multi-Turn: false
+  Context Length: Accessibility tree representation
+  Multi-Modal: false
+  Reproducibility: Self-hostable via Docker; Apache 2.0 license; 170 human trajectory recordings available
+  SOTA (Best Performance): 'GPT-4: 14.41% vs human: 78.24%'
+  Extras: 7 realistic websites with auto-login cookies; VisualWebArena extension adds multimodal support (ACL 2024); NeurIPS 2024 (Oral)

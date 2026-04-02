@@ -1,0 +1,18 @@
+- Name: MMSearch
+  Alias: "MMSearch: Benchmarking the Potential of Large Models as Multi-modal Search Engines"
+  Src:
+    - https://github.com/mmsearch/mmsearch.github.io
+    - https://arxiv.org/abs/2409.12959
+  Task Domain: Multimodal Search / AI Search Engine
+  Sub-task: Requery, Rerank, Summarization, End-to-end search
+  Evaluation Method: MMSearch-Engine pipeline evaluated on three individual tasks (requery, rerank, summarization) and one end-to-end task with complete searching process
+  Metrics Reported: "All, End-to-end, Requery, Rerank, Summarize (reported as percentages with Avg, News, and Knowledge subdivisions)"
+  Test Set Size: 300 manually curated instances across 14 subfields
+  Config: ""
+  Multi-Turn: false
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: true
+  Reproducibility: Medium - website repo exists but no evaluation code or data download links found
+  Used by: []
+  Extras: "ICLR 2025; GPT-4o with MMSearch-Engine achieves 62.3% (vs Human 69.2%), surpassing Perplexity Pro in end-to-end task; Dataset designed to prevent LMM training data overlap; Queries categorized into News (post-August 2024) and Knowledge (requiring rare information) categories"

@@ -1,0 +1,19 @@
+- Name: CritPt
+  Alias: Critical Point Benchmark
+  Src:
+    - https://critpt.com/
+    - https://github.com/CritPt-Benchmark/CritPt
+    - https://arxiv.org/abs/2509.26574
+    - https://artificialanalysis.ai/evaluations/critpt
+  Task Domain: Physics
+  Sub-task: Research-level physics reasoning
+  Evaluation Method: Guess-consistent, machine-verifiable answers with physics-informed scalable evaluation pipeline
+  Metrics Reported: Average accuracy over 5 runs x 70 test challenges
+  Test Set Size: 71
+  Multi-Turn: false
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: Open-source on GitHub and Hugging Face; evaluations monitored by Artificial Analysis
+  Used by:
+    - Artificial Analysis
+  Extras: Created by 50+ physics researchers across 11 subdomains (condensed matter, quantum physics, astrophysics, high energy physics, etc.); 71 composite research challenges decomposed into 190 modular checkpoints; GPT-5 (high) achieves only 5.7% base accuracy ris to ~10% with coding tools

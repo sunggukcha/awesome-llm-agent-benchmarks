@@ -1,0 +1,20 @@
+- Name: Multi-IF
+  Alias: 'Multi-IF: Benchmarking LLMs on Multi-Turn and Multilingual Instructions Following'
+  Src:
+    - https://github.com/google-research/google-research/tree/master/instruction_following_eval
+  Paper: https://arxiv.org/abs/2410.15553
+  Date: 2024-10-21 (submitted); 2024-11-13 (revised)
+  Task Domain: Instruction Following
+  Sub-task: Multi-turn and multilingual instruction following evaluation
+  Difficulty Levels: Various (spans multiple complexity levels)
+  Evaluation Method: Hybrid evaluation framework combining LLM-based and human annotation evaluation
+  Metrics Reported: Average accuracy across languages and turns
+  Test Set Size: 4501
+  Multi-Turn: true
+  Multi-Language: English + 7 additional languages (8 total, including Hindi, Russian, Chinese)
+  Multi-Modal: false
+  Reproducibility: Medium (prompts and evaluation code to be released publicly)
+  SOTA (Best Performance): 14 state-of-the-art LLMs evaluated; best performers achieve ~0.88 accuracy at turn 1 but drop to ~0.70 at turn 3
+  Used by:
+    - Research Community
+  Extras: Extends IFEval benchmark to multi-turn and multilingual settings; all evaluated LLMs show increased failure rates as turn count increases; non-Latin script languages show higher error rates; evaluates instruction following across 8 languages.

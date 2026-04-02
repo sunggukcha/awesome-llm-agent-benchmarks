@@ -1,0 +1,23 @@
+- Name: WritingBench
+  Alias: WritingBench: A Comprehensive Benchmark for Generative Writing
+  Src:
+    - https://github.com/X-PLUG/WritingBench
+    - https://huggingface.co/spaces/WritingBench/WritingBench
+  Paper: https://arxiv.org/abs/2503.05244
+  Date: 2025-03-07 (submitted March 7, 2025)
+  Task Domain: Writing / Generative Writing
+  Sub-task: Multi-dimensional writing evaluation across academic, business, legal, literary, educational, and marketing domains with criteria-aware scoring
+  Difficulty Levels: Various (covers different writing levels from informal to professional)
+  Evaluation Method: LLM-as-Judge using Claude models or finetuned critic model; query-dependent evaluation with 5 instance-specific criteria per query; 10-point scale scoring
+  Metrics Reported: Scores on 10-point scale for style, format, and length dimensions; overall scores and per-domain breakdowns
+  Test Set Size: 1,000 real-world writing queries
+  Config: ""
+  Multi-Turn: false
+  Context Length: 1,500+ average tokens per query
+  Multi-Language: English (primary)
+  Multi-Modal: false
+  Reproducibility: High (open-source, Apache-2.0 license, evaluation tools and framework available on GitHub)
+  SOTA: A 7B-parameter model using their framework outperformed GPT-4o in writing tasks
+  Used by:
+    - Research Community
+  Extras: 6 primary domains (Academic & Engineering, Finance & Business, Politics & Law, Literature & Arts, Education, Advertising & Marketing) with 100 fine-grained subdomains; dual evaluation approaches (LLM-as-Judge or finetuned critic model); introduced requirement-dimension scoring for style, format, and length; originally v1 had 1,239 queries

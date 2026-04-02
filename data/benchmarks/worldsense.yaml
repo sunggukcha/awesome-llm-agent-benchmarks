@@ -1,0 +1,21 @@
+- Name: WorldSense
+  Alias: WorldSense
+  Src:
+    - https://github.com/JaaackHongggg/WorldSense
+    - https://huggingface.co/datasets/honglyhly/WorldSense
+    - https://arxiv.org/abs/2502.04326
+  Date: "2026"
+  Task Domain: Text Query QA
+  Sub-task: Real-world omnimodal video understanding
+  Evaluation Method: Multi-choice QA with audio-visual synchronized videos; generation-based evaluation via VLMEvalKit with optional LLM answer extraction
+  Metrics Reported: Accuracy
+  Test Set Size: 3172 QA pairs across 1662 videos
+  Config: ""
+  Multi-Turn: false
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: true
+  Reproducibility: High - Dataset on HuggingFace, evaluation via VLMEvalKit, multiple expert annotator correction rounds
+  Used by:
+    - ICLR 2026 Community
+  Extras: 26 distinct task types, 8 primary domains, 67 fine-grained subcategories; requires synergistic audio-visual perception

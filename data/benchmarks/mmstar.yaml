@@ -1,0 +1,23 @@
+- Name: MMStar
+  Alias: MMStar (Multi-Modal Star)
+  Src:
+    - https://github.com/MMStar-Benchmark/MMStar
+    - https://arxiv.org/abs/2403.20330
+    - https://huggingface.co/datasets/Lin-Chen/MMStar
+  Paper: Are We on the Right Way for Evaluating Large Vision-Language Models? (arXiv:2403.20330)
+  Date: "2024"
+  Task Domain: Multimodal Understanding
+  Sub-task: 'Vision-language understanding (6 core capabilities: Coarse Perception, Fine-grained Perception, Instance Reasoning, Logical Reasoning, Science & Technology, Mathematics)'
+  Difficulty Levels: Hard (elite vision-indispensable)
+  Evaluation Method: Accuracy with Multi-modal Gain (MG) and Multi-modal Leakage (ML) metrics
+  Metrics Reported: Accuracy, Multi-modal Gain (MG), Multi-modal Leakage (ML)
+  Test Set Size: 1500
+  Multi-Turn: false
+  Context Length: Image + text input (single image per sample)
+  Multi-Language: English
+  Multi-Modal: true
+  Reproducibility: High (requires official evaluation code; models evaluated with and without visual input)
+  SOTA (Best Performance): 'GPT-4V (high) - 57.1% average accuracy (MG: 43.6%)'
+  Used by:
+    - Open Source Community
+  Extras: Accepted at NeurIPS 2024; 1,500 elite vision-indispensable samples curated from 22,401 initial samples across 6 core capabilities and 18 detailed axes

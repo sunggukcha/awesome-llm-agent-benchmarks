@@ -1,0 +1,23 @@
+- Name: MATH-500
+  Alias: MATH-500 (HuggingFaceH4 subset of MATH benchmark)
+  Src:
+    - https://huggingface.co/datasets/HuggingFaceH4/MATH-500
+    - https://arxiv.org/abs/2305.20050
+  Paper: https://arxiv.org/abs/2305.20050
+  Date: "2023-05-31"
+  Task Domain: STEM & Reasoning
+  Sub-task: Mathematical reasoning (Precalculus, Intermediate Algebra, Number Theory, Geometry, Algebra, Prealgebra, Counting & Probability)
+  Difficulty Levels: Level 1-5 (5 difficulty levels)
+  Evaluation Method: Final answer matching (outcome evaluation - models solve problems and provide final answers)
+  Metrics Reported: Accuracy (percentage of correctly solved problems)
+  Test Set Size: 500
+  Config: test (500 problems, test split only)
+  Multi-Turn: false
+  Context Length: N/A
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High (open-source dataset on HuggingFace, CC BY license)
+  Used by:
+    - OpenAI (for process supervision research)
+    - LLM evaluation community
+  Extras: 500-problem subset of the MATH benchmark created by OpenAI in the "Let's Verify Step by Step" paper; process supervision significantly outperforms outcome supervision; their process-supervised model solves 78% of problems; includes 7 subject categories and 5 difficulty levels

@@ -1,0 +1,21 @@
+- Name: SWE-Skills-Bench
+  Alias: SWE-Skills-Bench
+  Src:
+    - https://github.com/GeniusHTX/SWE-Skills-Bench
+  Paper: https://arxiv.org/abs/2603.15401
+  Date: ""
+  Task Domain: Software Engineering
+  Sub-task: 49 public SWE skills paired with authentic GitHub repositories; approximately 565 task instances across six SWE subdomains
+  Difficulty Levels: Medium to Hard
+  Evaluation Method: Docker containers + Claude Code CLI + Anthropic API; deterministic verification framework mapping acceptance criteria to execution-based tests
+  Metrics Reported: Pass rate (with-skill vs without-skill comparison), token usage, task completion metrics
+  Test Set Size: 565 task instances across 49 SWE tasks
+  Config: ""
+  Multi-Turn: true
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: false
+  Reproducibility: High (Docker + Claude Code CLI framework)
+  Used by:
+    - GeniusHTX
+  Extras: Evaluates whether providing agents with domain-specific skill documents improves task completion. Tasks span Python patterns, Kubernetes, CI/CD, observability, and more. Generates comparative reports for with-skill vs baseline performance.

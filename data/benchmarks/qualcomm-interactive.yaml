@@ -1,0 +1,21 @@
+- Name: Qualcomm-Interactive
+  Alias: QualcommInteractive, Qualcomm Interactive Cooking
+  Src:
+    - https://github.com/Qualcomm-AI-research/qualcomm_interactive_cooking_eval
+    - https://huggingface.co/datasets/qualcomm/qualcomm-interactive-cooking-dataset
+    - https://arxiv.org/abs/2511.21998
+  Date: "2025"
+  Task Domain: Audio Query QA
+  Sub-task: Cooking task guidance, Mistake detection, Instruction completion
+  Evaluation Method: Streaming evaluation (5-second intervals) or turn-based evaluation; predictions submitted as JSON with timestamps and feedback types (Instruction/Feedback/Success)
+  Metrics Reported: IC-Acc (Instruction Completion Accuracy), Precision/Recall/F1 (mistake detection), BERT/ROUGE-L (fluency)
+  Test Set Size: 109 videos, 1489 instructions (Main Set); 36 videos, 481 instructions (Advanced Planning Set)
+  Config: ""
+  Multi-Turn: true
+  Context Length: ""
+  Multi-Language: English
+  Multi-Modal: true
+  Reproducibility: High - Open-source code, HuggingFace dataset, BSD-3 license
+  Used by:
+    - NeurIPS 2025 Community
+  Extras: Built on CaptainCook4D dataset; mistake detection with timestamped alerts; tested on single A100 GPU

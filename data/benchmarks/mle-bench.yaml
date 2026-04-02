@@ -1,0 +1,14 @@
+- Name: MLE-Bench
+  Alias: 'MLE-Bench: A Benchmark for Machine Learning Engineering Agents'
+  Src:
+    - https://github.com/openai/mle-bench
+    - https://arxiv.org/abs/2410.07095
+  Task Domain: Machine learning engineering
+  Sub-task: Kaggle competition tasks (image classification, text classification, tabular prediction, audio classification, image-to-image, sequence-to-sequence)
+  Evaluation Method: Agents given 24 hours to download data, train models, and submit predictions; submissions graded against held-out test sets
+  Metrics Reported: any_medal_percentage (percentage of competitions where agent achieves at least a bronze medal)
+  Test Set Size: 75
+  Multi-Turn: false
+  Multi-Modal: true
+  Reproducibility: Docker environment provided; dataset preparation scripts (mlebench prepare); grading scripts (mlebench grade); requires Kaggle API credentials
+  Extras: 'Runtime 24 hours per agent; compute: 36 vCPUs, 440GB RAM, 24GB A10 GPU; Lite dataset 158GB, full dataset 3.3TB; evaluates ML agents on 75 Kaggle competitions'

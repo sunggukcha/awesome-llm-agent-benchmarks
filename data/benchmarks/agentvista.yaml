@@ -1,0 +1,16 @@
+- Name: AgentVista
+  Alias: Evaluating Multimodal Agents in Ultra-Challenging Realistic Visual Scenarios
+  Src:
+    - https://github.com/hkust-nlp/AgentVista
+    - https://arxiv.org/abs/2602.23166
+  Task Domain: Multimodal agent evaluation
+  Sub-task: Long-horizon hybrid tool use with visual understanding
+  Evaluation Method: Multi-step reasoning with interleaved tool use; agents ground visual cues, retrieve external information, and verify intermediate decisions
+  Metrics Reported: Accuracy (%)
+  Test Set Size: 209
+  Config: --max_tokens 65536 --temperature 1.0
+  Multi-Turn: true
+  Context Length: Max 65,536 tokens configurable
+  Multi-Modal: true
+  Reproducibility: Requires conda Python 3.8+, Chrome/Chromium browser, Serper.dev API key for web search; Apache 2.0 license
+  Extras: '209 tasks with 308 images (151 single-image, 58 multi-image queries); 7 categories (Commerce, Geography, Entertainment, Technology, Society, Academics, Culture) across 25 sub-domains; tools provided: web_search, image_search, visit, code_interpreter; average query length 401.4 tokens; best performer Gemini-3-Pro at 27.27% overall accuracy'

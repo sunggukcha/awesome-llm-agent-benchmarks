@@ -1,0 +1,21 @@
+- Name: ClawEval
+  Alias: ClawEval
+  Src:
+    - https://github.com/mcbuckeye/claweval
+  Paper: ""
+  Date: ""
+  Task Domain: LLM Agent Evaluation
+  Sub-task: 35 tasks across 7 categories: tool calling (5), coding (5), reasoning (5), writing (5), research (5), memory (5), speed (5)
+  Difficulty Levels: Medium
+  Evaluation Method: Deterministic scoring using keyword matching and tool call verification; supports any OpenAI-compatible API (LM Studio, Ollama, vLLM, cloud providers)
+  Metrics Reported: Task success rate, keyword match scores, timing metrics (for speed tasks)
+  Test Set Size: 35 tasks
+  Config: ""
+  Multi-Turn: false
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: false
+  Reproducibility: High (mock tool framework for reproducible function-calling tests)
+  Used by:
+    - Open Source Community
+  Extras: OpenClaw Model Evaluation Suite. Includes mock tool framework for reproducible function-calling tests. Generates JSON results with timestamps and HTML dashboard with radar charts and speed comparisons. MIT license.

@@ -1,0 +1,16 @@
+- Name: WebVoyager
+  Alias: Building an End-to-End Web Agent with Large Multimodal Models
+  Src:
+    - https://github.com/MinorJerry/WebVoyager
+    - https://arxiv.org/abs/2401.13919
+  Task Domain: Web browsing
+  Sub-task: Web navigation
+  Evaluation Method: GPT-4V-based automatic evaluation with human evaluation for validation; achieves 85.3% agreement with human judgment
+  Metrics Reported: Task success rate
+  Test Set Size: 733
+  Config: --max_iter 15 --temperature 1 --seed 42 --api_model gpt-4-vision-preview --window_width 1024 --window_height 768
+  Multi-Turn: true
+  Context Length: 1024x768 screenshots with configurable max_attached_imgs for context clipping
+  Multi-Modal: true
+  Reproducibility: Requires conda Python 3.10+, Chrome/Chromium browser, OpenAI API key; Apache 2.0 license
+  Extras: Uses GPT-4-ACT for bounding box overlays on interactive elements; supports text-only mode via accessibility tree; integrates 90 GAIA web browsing tasks; automated GPT-4V evaluation tool for judging task completion; evaluates on 15 real-world websites

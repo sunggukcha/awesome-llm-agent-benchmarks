@@ -1,0 +1,24 @@
+- Name: SimpleQA
+  Alias: Measuring short-form factuality in large language models
+  Src:
+    - https://openai.com/index/introducing-simpleqa/
+    - https://cdn.openai.com/papers/simpleqa.pdf
+    - https://github.com/openai/simple-evals
+    - https://huggingface.co/datasets/basicv8vc/SimpleQA
+  Paper: https://cdn.openai.com/papers/simpleqa.pdf
+  Date: "2024"
+  Task Domain: Question Answering
+  Sub-task: Short-form factuality evaluation
+  Difficulty Levels: Not explicitly defined
+  Evaluation Method: Direct answer grading comparing model response to gold answer
+  Metrics Reported: Correct percentage (%)
+  Test Set Size: 4326
+  Multi-Turn: false
+  Context Length: Not explicitly specified
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: Code available on GitHub (MIT License), dataset on HuggingFace (MIT License), evaluation scripts provided in simple-evals repository
+  Used by:
+    - OpenAI models
+    - Various LLMs
+  Extras: 'Designed to measure parametric knowledge without tools/retrieval. Questions are short, fact-seeking across diverse topics (Science, Politics, Sports, Art, Geography, History, Music, TV shows, etc.). Answer types: Person, Place, Date, Number, Other. With tools the benchmark becomes trivial as questions are answerable via web search. Benchmark scores: gpt-4.5-preview (62.5%), o3 (49.4%), o1 (42.6%), Claude 3.5 Sonnet (28.9%). Source: OpenAI SimpleQA.'

@@ -1,0 +1,25 @@
+- Name: Arena-Hard
+  Alias: Arena-Hard-Auto
+  Src:
+    - https://github.com/lmarena/arena-hard-auto
+    - https://huggingface.co/collections/lmarena-ai/arena-hard-auto-680998796296d1462c729b6c
+    - https://huggingface.co/datasets/lmarena-ai/arena-hard-auto
+  Paper: https://arxiv.org/abs/2406.11939
+  Date: 2024-06-19
+  Task Domain: Reasoning
+  Sub-task: Open-ended LLM benchmark with hard prompts from Chatbot Arena, covering software engineering, math, and creative writing
+  Difficulty Levels: Hard (challenging real-world user queries)
+  Evaluation Method: GPT-4.1 or Gemini-2.5 as automatic judge; win rate comparison between models
+  Metrics Reported: Scores (%), Confidence Intervals (%)
+  Test Set Size: 750 (500 hard prompts + 250 creative writing queries in v2.0)
+  Config: ""
+  Multi-Turn: false
+  Context Length: 16000-32000 (judge max_tokens)
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High (open-source, reproducible methodology, HuggingFace dataset available)
+  SOTA (Best Performance): o3-2025-04-16 at 85.9% (with Gemini-2.5 as judge)
+  Used by:
+    - Research Community
+    - LMArena (Chatbot Arena)
+  Extras: "Arena-Hard-Auto employs automatic judges (GPT-4.1, Gemini-2.5) as a cheaper/faster approximator to human preference; v2.0 contains 500 fresh challenging real-world queries (software engineering, math) and 250 creative writing queries; supports Style Control for markdown density and token length; provides highest correlation and separability to LMArena among open-ended LLM benchmarks"

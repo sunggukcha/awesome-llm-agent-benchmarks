@@ -1,0 +1,22 @@
+- Name: RULER
+  Alias: "RULER: What's the Real Context Size of Your Long-Context Language Models?"
+  Src:
+    - https://github.com/NVIDIA/RULER
+  Paper: https://arxiv.org/abs/2404.06654
+  Date: 2024-04-09 (accepted to COLM 2024)
+  Task Domain: Reasoning
+  Sub-task: Long-context evaluation with synthetic configurable tasks (needle-in-a-haystack, variable tracking, common words extraction, frequency words extraction, QA)
+  Difficulty Levels: Configurable (varies by task complexity and sequence length from 4K to 128K)
+  Evaluation Method: Synthetic task evaluation across 4 categories (Retrieval, Multi-hop Tracing, Aggregation, Question Answering) with 13 task configurations
+  Metrics Reported: Accuracy (percentage)
+  Test Set Size: Configurable (generates synthetic examples for evaluation)
+  Config: ""
+  Multi-Turn: false
+  Context Length: Up to 128K tokens (tests at 4K, 8K, 16K, 32K, 64K, 128K)
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High (open-source, GitHub repository, Docker container available)
+  SOTA (Best Performance): Jamba-1.5-large (94B/398B) with 96.0% average accuracy; Gemini-1.5-pro with 95.8% average; Qwen2.5-14B-Instruct-1M with 95.7% average
+  Used by:
+    - Research Community
+  Extras: RULER expands the vanilla needle-in-a-haystack (NIAH) test with configurable sequence length and task complexity; 4 task categories (Retrieval, Multi-hop Tracing, Aggregation, QA); 13 task configurations evaluated; key finding is that despite near-perfect NIAH performance, most models show large degradation as sequence length increases beyond claimed context sizes

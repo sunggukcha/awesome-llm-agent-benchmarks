@@ -1,0 +1,20 @@
+- Name: CRUXEval
+  Alias: Code Reasoning, Understanding, and eXecution Evaluation
+  Src:
+    - https://github.com/minimario/cruxeval
+  Paper: https://arxiv.org/abs/2401.03065
+  Date: "2024-01-05"
+  Task Domain: Code
+  Sub-task: 'Code execution prediction - two subtasks: (1) input prediction: given a function and target output, predict valid input; (2) output prediction: given a function and input, predict the correct output'
+  Difficulty Levels: Functions are 3-13 lines of Python code
+  Evaluation Method: Pass@1 (execution correctness)
+  Metrics Reported: Pass@1 accuracy
+  Test Set Size: 800
+  Multi-Turn: false
+  Multi-Language: Python
+  Multi-Modal: false
+  Reproducibility: High (open-source code and benchmark generation recipe available on GitHub)
+  SOTA (Best Performance): GPT-4 with Chain-of-Thought achieves 75% (input prediction) and 81% (output prediction) Pass@1
+  Used by:
+    - Research Community
+  Extras: 800 Python functions (3-13 lines each); benchmark evaluates code reasoning, understanding, and execution capabilities; tested 20 code models; paper notes many high-scoring HumanEval models do not show same improvements on CRUXEval

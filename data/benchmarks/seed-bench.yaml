@@ -1,0 +1,14 @@
+- Name: SEED-Bench
+  Alias: SEED-Bench (Benchmarking Multimodal Large Language Models with Generative Comprehension)
+  Src:
+    - https://github.com/AILab-CVC/SEED-Bench
+    - https://huggingface.co/datasets/AILab-CVC/SEED-Bench
+    - https://arxiv.org/abs/2307.16125
+    - https://arxiv.org/abs/2311.17092
+    - https://arxiv.org/abs/2404.16790
+  Paper: https://arxiv.org/abs/2307.16125
+  Date: "2023-07-30"
+  Multi-Turn: false
+  Multi-Modal: true
+  Reproducibility: High (open-source code, HuggingFace dataset, eval.py provided, leaderboard for community assessment)
+  Extras: 'Multiple versions: SEED-Bench-1 (12 evaluation dims, accepted at CVPR 2024), SEED-Bench-2 (27 dims including text/image generation), SEED-Bench-2-Plus (Charts, Maps, Webs), SEED-Bench-H (34 dims with generation tasks); evaluates 18+ models including GPT-4V, Gemini-Pro-Vision, Claude-3-Opus; available on HuggingFace, ModelScope; Apache License 2.0'

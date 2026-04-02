@@ -1,0 +1,22 @@
+- Name: GSM8K
+  Alias: Grade School Math 8K
+  Src:
+    - https://github.com/openai/grade-school-math
+    - https://huggingface.co/datasets/openai/gsm8k
+  Paper: https://arxiv.org/abs/2110.14168
+  Date: "2021"
+  Task Domain: Mathematical Reasoning
+  Sub-task: Grade school math word problem solving
+  Evaluation Method: Model accuracy on extracting final numeric answers from solutions
+  Metrics Reported: Accuracy
+  Test Set Size: 1000
+  Multi-Turn: false
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High (public dataset and evaluation code on GitHub)
+  Used by:
+    - OpenAI
+    - Google
+    - Anthropic
+    - Various LLM research teams
+  Extras: Contains 8.5K math problems total (7.5K training, 1K test); difficulty range 2-8 solution steps per problem; baseline GPT-3 achieves 34.8% accuracy; verifier-based methods significantly improve performance

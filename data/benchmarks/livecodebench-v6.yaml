@@ -1,0 +1,24 @@
+- Name: LiveCodeBench
+  Alias: LiveCodeBench
+  Src:
+    - https://github.com/LiveCodeBench/LiveCodeBench
+    - https://livecodebench.github.io
+    - https://huggingface.co/livecodebench
+  Paper: https://arxiv.org/abs/2403.07974
+  Date: 2024
+  Task Domain: STEM & Reasoning
+  Sub-task: Code generation, self-repair, test output prediction, code execution
+  Difficulty Levels: Beginner to Advanced (competitive programming)
+  Evaluation Method: Code execution with pass@1 and pass@5 metrics
+  Metrics Reported: pass@1, pass@5
+  Test Set Size: 1055
+  Config: --release_version release_v6
+  Multi-Turn: false
+  Context Length: Varies by problem
+  Multi-Language: Python, Java, C++, JavaScript, Go, Rust
+  Multi-Modal: false
+  Reproducibility: High
+  Used by:
+    - LiveCodeBench team
+    - Multiple code LLM research teams
+  Extras: Version 6 (release_v6) covers problems from May 2023 to April 2025. Contamination-free evaluation by using only problems released after model training cutoff. Problems sourced from LeetCode, AtCoder, and Codeforces.

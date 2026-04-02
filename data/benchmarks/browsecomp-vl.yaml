@@ -1,0 +1,19 @@
+- Name: MM-BrowseComp
+  Alias: BrowseComp-VL, Multimodal BrowseComp
+  Src:
+    - https://github.com/MMBrowseComp/MM-BrowseComp
+    - https://huggingface.co/datasets/mmbrowsecomp/MMBrowseComp
+    - https://arxiv.org/abs/2508.13186
+  Task Domain: Multimodal Browsing Agents
+  Sub-task: Multi-hop Question Answering over Images and Videos
+  Evaluation Method: GPT-4o as judge model; measures answer accuracy against ground truth
+  Metrics Reported: Accuracy
+  Test Set Size: 224 (expanded to 400 in January 2026)
+  Config: ""
+  Multi-Turn: false
+  Context Length: ""
+  Multi-Language: English (primarily)
+  Multi-Modal: true
+  Reproducibility: Medium - dataset is encrypted to prevent models from directly retrieving answers online; requires decryption step (src/decrypt.py) before evaluation
+  Used by: []
+  Extras: "Benchmark evaluates multimodal retrieval and reasoning over web content. Even top models (OpenAI o3) achieve only ~29% accuracy. Covers 4 domains (Geography, Media, Technology, Society) with 9 subtask types including Visual Geolocalization, Electronics Identification, Financial Chart Analysis, etc. Dataset protected with canary string for filtering from training corpora."

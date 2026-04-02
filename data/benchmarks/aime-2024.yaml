@@ -1,0 +1,23 @@
+- Name: AIME 2024
+  Alias: 2024 American Invitational Mathematics Examination
+  Src:
+    - https://github.com/math-ai-org/aime24
+    - https://artofproblemsolving.com/contests/aime
+    - https://huggingface.co/datasets/math-ai/aime24
+  Paper: https://math-ai-org.github.io/aime24/AIME24.pdf
+  Date: "2024"
+  Task Domain: STEM & Reasoning
+  Sub-task: Mathematical problem solving (competition math - AIME level)
+  Difficulty Levels: Advanced (AIME level)
+  Evaluation Method: Code execution for numerical answers (exact match, integers 0-999)
+  Metrics Reported: Accuracy
+  Test Set Size: 30
+  Multi-Turn: false
+  Context Length: N/A
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High
+  Used by:
+    - Math-AI team
+    - Research community
+  Extras: AIME is a 15-problem per exam, 3-hour examination. All problems are answered by an integer between 0 and 999. For 2024, mean scores were 5.89 (AIME I) and 5.45 (AIME II) out of 15.

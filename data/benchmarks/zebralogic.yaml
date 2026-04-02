@@ -1,0 +1,21 @@
+- Name: ZebraLogic
+  Alias: 'ZebraLogic: On the Scaling Limits of LLMs for Logical Reasoning'
+  Src:
+    - https://huggingface.co/spaces/allenai/ZebraLogic
+    - https://huggingface.co/datasets/allenai/ZebraLogicBench
+  Paper: https://arxiv.org/abs/2502.01100
+  Date: 2025-02-03 (accepted to ICML 2025)
+  Task Domain: Reasoning
+  Sub-task: Logic grid puzzles derived from constraint satisfaction problems (CSPs) with controllable complexity
+  Difficulty Levels: '4 levels (Small: search space less than 10^3, Medium: 10^3 to 10^6, Large: 10^6 to 10^10, X-Large: 10^10 or greater); grid sizes from 2x2 to 6x6'
+  Evaluation Method: One-shot in-context learning with example puzzle and solution in JSON format; grid-level accuracy (all cells correct = solved)
+  Metrics Reported: Grid-level accuracy (primary), Cell-level accuracy (secondary)
+  Test Set Size: 1000
+  Multi-Turn: false
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High (open-source, HuggingFace Space and dataset available)
+  SOTA (Best Performance): 81.0% grid-level accuracy (o1 model)
+  Used by:
+    - Research Community
+  Extras: Identifies "curse of complexity" where accuracy drops dramatically as search space exceeds 10^7; explores enhancement strategies including best-of-N sampling, backtracking, and self-verification; puzzle types include FoundAt, SameHouse, NotAt, DirectLeft/Right, SideBySide, Left/RightOf, One/TwoBetween

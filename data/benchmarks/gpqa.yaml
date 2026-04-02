@@ -1,0 +1,23 @@
+- Name: GPQA
+  Alias: Graduate-Level Google-Proof Q&A
+  Src:
+    - https://github.com/idjadon/GPPQA
+    - https://huggingface.co/datasets/gaoaxzhou/GPQA
+  Paper: https://arxiv.org/abs/2210.03573
+  Date: 2022
+  Task Domain: STEM & Reasoning
+  Sub-task: Graduate-level science question answering
+  Difficulty Levels: Expert (graduate-level)
+  Evaluation Method: Multiple choice with expert-verified answers
+  Metrics Reported: Accuracy
+  Test Set Size: 44777
+  Config: ""
+  Multi-Turn: false
+  Context Length: N/A
+  Multi-Language: English only
+  Multi-Modal: false
+  Reproducibility: High
+  Used by:
+    - Google DeepMind
+    - Multiple LLM research teams
+  Extras: Expert-verified answers by PhD-level scientists. Domains include Biology, Chemistry, and Physics. Designed to be resistant to training data contamination.

@@ -1,0 +1,17 @@
+- Name: Global-MMLU-Lite
+  Src:
+    - https://www.artificialanalysis.ai/evaluations/global-mmlu-lite
+    - https://huggingface.co/datasets/CohereLabs/Global-MMLU-Lite
+  Paper: https://arxiv.org/abs/2412.03304
+  Date: "2024-12-01"
+  Task Domain: Knowledge and Reasoning
+  Sub-task: Multiple-choice question answering across diverse subjects and languages
+  Evaluation Method: Automatic evaluation with 4-option multiple choice questions
+  Metrics Reported: Score (percentage correct), Token Usage (input, reasoning, answer tokens), Cost (USD)
+  Test Set Size: 11000
+  Multi-Turn: false
+  Multi-Language: '18 languages: Arabic, Bengali, Burmese, Chinese, English, French, German, Hindi, Indonesian, Italian, Japanese, Korean, Portuguese, Spanish, Swahili, Welsh, Yoruba, Albanian'
+  Multi-Modal: false
+  Used by:
+    - Artificial Analysis Intelligence Index
+  Extras: 'Lightweight multilingual version of MMLU evaluating knowledge and reasoning across diverse languages and cultural contexts. Contains 43 subject classes across 6 categories (STEM, Business, Medical, Other, Social Sciences, Humanities). Each language has 200 Culturally Sensitive and 200 Culturally Agnostic questions. Dataset: CohereLabs/Global-MMLU-Lite on HuggingFace.'

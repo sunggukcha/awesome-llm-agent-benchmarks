@@ -1,0 +1,31 @@
+- Name: AgentBench
+  Alias: AgentBench
+  Src:
+    - https://github.com/THUDM/AgentBench
+    - https://arxiv.org/abs/2308.03688
+  Paper: https://arxiv.org/abs/2308.03688
+  Date: "2023-08-07"
+  Task Domain: LLM Agent Evaluation
+  Sub-task: '8 environments: Operating System (OS), Database (DB), Knowledge Graph (KG), Digital Card Game (DCG), Lateral Thinking Puzzles (LTP), House-Holding (HH/ALFWorld), Web Shopping (WS/WebShop), Web Browsing (WB/Mind2Web). Metrics vary: OS/DB/HH use Success Rate, KG uses F1 score, DCG/WS use Reward, LTP uses Game Progress, WB uses Step SR.'
+  Evaluation Method: Multi-turn interaction requiring LLMs to generate responses autonomously across various real-world scenarios in Docker-based environments
+  Metrics Reported: 'Per environment: Success Rate (OS, DB, HH), F1 score (KG), Reward (DCG, WS), Game Progress (LTP), Step SR (WB). Overall Assessment (OA) score.'
+  Test Set Size: 1000
+  Config: Python 3.9 (conda), Docker required. Quick Start guide available for AgentBench FC and v0.2.
+  Multi-Turn: true
+  Context Length: 2,048 tokens max; 3,500 token cutoff for conversation truncation
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High - Docker containerization, detailed 4-step Quick Start guide, Python 3.9 conda environment, Lite preset available
+  SOTA (Best Performance): gpt-4 achieves OA 4.01; best open-source ≤70B is codellama-34b with OA 0.96
+  Used by:
+    - GPT-4
+    - GPT-3.5-turbo
+    - Claude
+    - CodeLlama-34B
+    - Vicuna
+    - Alpaca
+    - MOSS
+    - Falcon
+    - Llama-2
+    - InternLM
+  Extras: 'Published at ICLR 2024. First benchmark to evaluate LLM-as-Agent across diverse environments. AgentBench FC (Function Calling) version available with 5 tasks. VisualAgentBench exists separately for multi-modal evaluation. Average turns per task: OS 8, DB 5, KG 15, DCG 30, LTP 25, HH 35, WS 5, WB 10.'

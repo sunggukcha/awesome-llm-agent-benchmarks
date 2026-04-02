@@ -1,0 +1,13 @@
+- Name: PrivLM-Bench
+  Alias: 'PrivLM-Bench: A Multi-level Privacy Evaluation Benchmark for Language Models'
+  Src:
+    - https://aclanthology.org/2024.acl-long.4/
+    - https://arxiv.org/abs/2405.10051
+  Paper: https://aclanthology.org/2024.acl-long.4/
+  Date: "2024"
+  Multi-Turn: false
+  Multi-Modal: false
+  Reproducibility: High
+  Used by:
+    - ACL 2024 community
+  Extras: 'ACL 2024 (Volume 1: Long Papers); addresses inference data privacy during actual usage; evaluates privacy leakage across differential privacy implementations; three datasets from GLUE benchmark'

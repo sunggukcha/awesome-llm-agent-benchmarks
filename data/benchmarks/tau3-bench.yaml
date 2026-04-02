@@ -1,0 +1,21 @@
+- Name: "TAU3-Bench"
+  Alias: "Tau3 Benchmark"
+  Src:
+    - "https://github.com/mpdmanash/tau3_bench"
+  Paper: ""
+  Date: "2026-01-27"
+  Task Domain: "General Agent"
+  Sub-task: "Planning and Reasoning"
+  Difficulty Levels: ""
+  Evaluation Method: "Uses STRIPS planner as verifier and world simulator. Single runs via `uv run inspect eval tau3bench_task.py`; full benchmark via `run_tau3bench.sh`"
+  Metrics Reported: ""
+  Test Set Size: 0
+  Config: ""
+  Multi-Turn: false
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: false
+  Reproducibility: "Requires `uv sync` then `run_tau3bench.sh`; results viewable with `uv run inspect view --log-dir <log-directory>`"
+  Used by:
+    - ""
+  Extras: "Tau2-like benchmark with STRIPS planner as verifier and world simulator. Key files: tasks/, strips.py, tau3bench_task.py, tool_generator.py"

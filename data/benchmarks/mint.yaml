@@ -1,0 +1,24 @@
+- Name: MINT
+  Alias: MINT-Bench, Multi-turn Interaction with Tools and Language Feedback
+  Src:
+    - https://github.com/xingyaoww/mint-bench
+    - https://arxiv.org/abs/2309.10691
+  Paper: https://arxiv.org/abs/2309.10691
+  Date: "2023-09-19"
+  Task Domain: LLM Agent Evaluation
+  Sub-task: Reasoning, Coding, Decision-Making
+  Evaluation Method: Multi-turn interaction requiring LLMs to generate and execute Python code to access external tools; natural language feedback simulated by GPT-4
+  Metrics Reported: Performance gains in absolute percentage (1-8% per tool-use turn; 2-17% with natural language feedback)
+  Config: Docker required for sandboxing untrusted model-generated code; Python environment
+  Multi-Turn: true
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High - GPT-4 simulated feedback ensures consistent evaluation; Docker-based sandboxing
+  Used by:
+    - GPT-4
+    - Claude
+    - Llama-2
+    - Vicuna
+    - Mistral
+    - Other open-source models
+  Extras: 'Published at ICLR 2024; evaluates 20 LLMs (4 closed-source, 16 open-source); key finding: better single-turn performance does NOT guarantee better multi-turn performance; SIFT and RLHF surprisingly hurt multi-turn capabilities'

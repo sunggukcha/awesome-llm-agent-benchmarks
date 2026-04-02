@@ -1,0 +1,27 @@
+- Name: VQAv2
+  Alias: Visual Question Answering v2
+  Src:
+    - https://visualqa.org/
+    - https://arxiv.org/abs/1612.00837
+    - https://github.com/GT-Vision-Lab/VQA
+  Paper: https://arxiv.org/abs/1612.00837
+  Date: "2017-05-15"
+  Task Domain: Visual Question Answering
+  Sub-task: Visual Question Answering
+  Evaluation Method: Open-ended text answer evaluation with 10 ground truth answers per question; models generate free-form answers and accuracy is computed after preprocessing (lowercasing, removing punctuation, converting number words to digits, removing articles)
+  Metrics Reported: Accuracy
+  Test Set Size: 447793
+  Multi-Turn: false
+  Multi-Language: English only
+  Multi-Modal: true
+  Reproducibility: Python evaluation tools available at https://github.com/GT-Vision-Lab/VQA; dataset available at visualqa.org
+  SOTA (Best Performance): ' ~83% accuracy (up to 2021 challenge winners)'
+  Used by:
+    - BUTD
+    - MCB
+    - BAN
+    - DFAF
+    - ViLBERT
+    - LXMERT
+    - UNITER
+  Extras: 'VQAv2 balanced the original VQA dataset by collecting complementary images for each question - two similar images that yield different answers. This addresses language priors where models learn to exploit statistical patterns in questions rather than truly understanding images. Dataset: 82,783 training images, 40,504 validation images, 81,434 test images; 443,757 training questions, 214,354 validation questions, 447,793 test questions; 10 ground truth answers per question.'

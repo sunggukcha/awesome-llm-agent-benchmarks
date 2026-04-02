@@ -1,0 +1,22 @@
+- Name: LiveBench
+  Alias: 'LiveBench: A Challenging, Contamination-Free LLM Benchmark'
+  Src:
+    - https://github.com/livebench/livebench
+    - https://huggingface.co/datasets/livebench/livebench
+  Paper: https://arxiv.org/abs/2406.19314
+  Date: 2024-06-27 (submitted); revised 2025-04-18; ICLR 2025 Spotlight
+  Task Domain: Reasoning, Math, Coding, Language, Data Analysis, Instruction Following
+  Sub-task: Multi-task benchmark with 18 diverse tasks across 6 categories including recently released math competitions, arXiv papers, news articles, and IMDb synopses
+  Difficulty Levels: High (top models achieve below 70% accuracy)
+  Evaluation Method: Automatic scoring according to verifiable ground-truth answers without LLM judges
+  Metrics Reported: Accuracy
+  Test Set Size: 29000
+  Multi-Turn: false
+  Multi-Language: English
+  Multi-Modal: false
+  Reproducibility: High (open-source, monthly question releases, public HuggingFace datasets)
+  SOTA (Best Performance): Below 70% accuracy for top models
+  Used by:
+    - Research Community
+    - ICLR 2025 (Spotlight Paper)
+  Extras: ICLR 2025 Spotlight paper; designed to limit test set contamination by releasing new questions monthly; harder contamination-limited versions of Big-Bench Hard, AMPS, and IFEval; covers models from 0.5B to 405B parameters

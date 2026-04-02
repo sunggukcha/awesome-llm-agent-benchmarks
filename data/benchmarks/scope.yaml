@@ -1,0 +1,23 @@
+- Name: SCOPE
+  Alias: Simulation and Camera Operations for Perception and Evaluation
+  Src:
+    - https://github.com/HindsboNikolaj/SCOPE
+    - https://doi.org/10.1145/3757279.3785641
+  Paper: https://doi.org/10.1145/3757279.3785641
+  Date: "2026"
+  Task Domain: PTZ Camera Control / Computer Vision
+  Sub-task: Camera control, visual perception, object tracking, OCR, spatial reasoning via tool-use agents
+  Difficulty Levels: '8 categories: Counting, Descriptor, Location/Spatial, OCR Identification, Single Call, Multi-step Command, Multi-step Reasoning, Comparative Relational'
+  Evaluation Method: Execution-based evaluation in Blender simulation; LLM-as-Judge scoring (GPT-4o) for final metrics; per-category and overall accuracy
+  Metrics Reported: Task success rate / accuracy (overall and per-category across 8 task types)
+  Test Set Size: 536
+  Config: YAML config (configs/agent_config.yaml); SLM backend (Ollama/vLLM/OpenAI-compatible); VLM backend (Moondream API/local, Qwen2.5-VL); --judge flag for one-step evaluation
+  Multi-Turn: true
+  Context Length: Variable by SLM model (up to 16K tokens for Qwen3-30B-A3B)
+  Multi-Language: English only
+  Multi-Modal: true
+  Reproducibility: Medium - requires Blender 4.0+, Python 3.10+, specific SLM/VLM backends; MIT license; public benchmark CSV and scenes
+  SOTA (Best Performance): 73.8% overall accuracy (Qwen3-30B-A3B + Moondream3)
+  Used by:
+    - HRI 2026 (ACM/IEEE International Conference on Human-Robot Interaction)
+  Extras: Sim-to-Real transfer benchmark; 9 tools with OpenAI function-calling schema (PTZ camera + VLM perception); tool schema identical to real PTZ camera APIs for sim-to-real transfer; 19 SLM+VLM combinations evaluated; Blender-based simulation environment; supports tool-use agents with multi-step reasoning chains

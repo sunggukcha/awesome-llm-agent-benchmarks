@@ -1,0 +1,20 @@
+- Name: AA-Omniscience
+  Alias: 'AA-Omniscience: Knowledge and Hallucination Benchmark'
+  Src:
+    - https://artificialanalysis.ai/evaluations/omniscience
+    - https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public
+    - https://arxiv.org/abs/2511.13029
+  Task Domain: Knowledge and Hallucination
+  Sub-task: Factual Recall
+  Evaluation Method: No-context approach where models receive no tools or external context. A grading model (Google Gemini 2.5 Flash Preview) classifies answers as CORRECT, INCORRECT, PARTIAL_ANSWER, or NOT_ATTEMPTED.
+  Metrics Reported: AA-Omniscience Index (ranges -100 to 100, measuring factual recall while penalizing hallucinations and rewarding abstention), AA-Omniscience Accuracy (proportion of correctly answered questions), AA-Omniscience Hallucination Rate (proportion of incorrect answers out of all non-correct responses)
+  Test Set Size: 6000
+  Config: No-context (no tools or external context provided)
+  Multi-Turn: false
+  Context Length: N/A - no-context evaluation
+  Multi-Language: English (primarily)
+  Multi-Modal: false
+  Reproducibility: All evaluations conducted independently by Artificial Analysis on dedicated hardware
+  Used by:
+    - Artificial Analysis
+  Extras: '6 domains (Law, Health, Business, Software Engineering, Humanities & Social Sciences, Science Engineering & Mathematics) with 42 topics. Measures hallucination by tracking when models answer incorrectly when they should have refused. Public subset is 600 questions (10% of full dataset). Paper: arXiv 2511.13029 (published Nov 2025).'

@@ -1,0 +1,21 @@
+- Name: Video-MME
+  Alias: Video-MME
+  Src:
+    - https://github.com/MME-Benchmarks/Video-MME
+    - https://huggingface.co/datasets/lmms-lab/Video-MME
+    - https://arxiv.org/abs/2405.21075
+  Date: "2024"
+  Task Domain: Text Query QA
+  Sub-task: Video multimodal understanding (Knowledge, Film & Television, Sports, Life Record, Multilingual)
+  Evaluation Method: Multiple-choice questions (A/B/C/D) with video frames, subtitles, and audio as input; self-evaluated accuracy
+  Metrics Reported: Accuracy
+  Test Set Size: 2700 QA pairs across 900 videos (254 hours total)
+  Config: ""
+  Multi-Turn: false
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: true
+  Reproducibility: High - Data on HuggingFace, eval scripts provided, supports VLMEvalKit and LMMs-Eval
+  Used by:
+    - CVPR 2025 Community
+  Extras: Supports audio modality; evaluates Short (<2m), Medium (4-15m), and Long (30-60m) videos; subtitles-optional evaluation mode

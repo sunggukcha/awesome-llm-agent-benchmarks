@@ -1,0 +1,21 @@
+- Name: AndroidWorld
+  Alias: AndroidWorld
+  Src:
+    - https://github.com/google-research/android_world
+    - https://arxiv.org/abs/2405.14573
+    - https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/edit?gid=0#gid=0
+    - https://google-research.github.io/android_world/task_list.html
+  Task Domain: Mobile device control (Android OS)
+  Sub-task: 116 hand-crafted tasks across 20 real-world apps (Audio Recorder, Chrome, Simple Gallery Pro, Markor, OsmAnd Maps, Simple SMS Messenger, Joplin, Broccoli, Retro Music, Simple Calendar Pro, Simple Draw Pro, OpenTracks, Tasks, VLC, Contacts, Clock, Camera, Files) with dynamic task instantiation creating millions of unique variations
+  Evaluation Method: Agents interact with Android emulator through actions (taps, swipes, text input, etc.) and receive durable reward signals indicating task completion. Step limits set to approximately 2x human average completion time.
+  Metrics Reported: Task completion success rate
+  Test Set Size: 116 tasks
+  Config: run.py --suite_family=android_world --agent_name=t3a_gpt4 --perform_emulator_setup
+  Multi-Turn: true
+  Context Length: ""
+  Multi-Language: false
+  Multi-Modal: true
+  Reproducibility: High (Docker support, specific AVD config Pixel 6 Tiramisu API 33, conda environment with Python 3.11+, checkpointing for interrupted runs)
+  Used by:
+    - Google Research
+  Extras: Supports MiniWoB++ web-based tasks; baseline best agent achieved 30.6% task completion; task tags include requires_setup, data_entry, complex_ui_understanding, parameterized, game_playing, multi_app, memorization, math_counting, screen_reading, verification, information_retrieval, transcription, repetition, search, data_edit

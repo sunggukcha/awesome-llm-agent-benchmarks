@@ -1,0 +1,24 @@
+- Name: ChartQA
+  Alias: 'ChartQA: A Benchmark for Question Answering about Charts with Visual and Logical Reasoning'
+  Src:
+    - https://github.com/lumabel/ChartQA
+    - https://huggingface.co/datasets/lumabel/ChartQA
+    - https://arxiv.org/abs/2203.10244
+  Paper: https://arxiv.org/abs/2203.10244
+  Date: 2022-03
+  Task Domain: Chart Understanding
+  Sub-task: Chart Question Answering with visual and logical reasoning
+  Evaluation Method: Automatic evaluation based on answer matching (relaxed accuracy metrics)
+  Metrics Reported: Accuracy (relaxed exact match), human evaluation
+  Test Set Size: 32939
+  Config: test (private), testmini (public subset)
+  Multi-Turn: false
+  Context Length: Chart image + natural language question
+  Multi-Language: English
+  Multi-Modal: true
+  Reproducibility: High (open-source GitHub repo, HuggingFace dataset, ACL 2022 Findings paper)
+  SOTA (Best Performance): T5-based models with visual features achieve best results; significant gap compared to human performance remains on complex reasoning questions
+  Used by:
+    - Research Community
+    - Multimodal LLM evaluation
+  Extras: '9.6K human-written questions + 23.1K questions generated from chart summaries. Addresses complex reasoning questions involving logical and arithmetic operations, as well as visual chart features. Two transformer-based models introduced: one using chart image encoding, another combining visual features with chart data tables. Published at ACL 2022 Findings.'

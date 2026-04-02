@@ -1,0 +1,20 @@
+- Name: BFCL v3
+  Alias: 'Berkeley Function Calling Leaderboard V3: Multi-Turn & Multi-Step Function Calling'
+  Src:
+    - https://github.com/ShishirPatil/gorilla/tree/main/berkeley-function-call-leaderboard
+  Paper: https://proceedings.mlr.press/v202/patil25a.html
+  Date: 2025 (ICML 2025)
+  Task Domain: Function Calling
+  Sub-task: Multi-turn and multi-step function calling evaluation across 8 API domains (Vehicle Control, Trading Bots, Travel Booking, Gorilla File System, Message API, Twitter API, Ticket API, Math API)
+  Difficulty Levels: 'Base Multi-Turn (foundational), Augmented Multi-Turn (complex scenarios: Missing Parameters, Missing Functions, Long-Context, Composite)'
+  Evaluation Method: Dual evaluation combining state-based checks (comparing backend system state after function execution) and response-based checks (comparing execution paths against minimal viable trajectories)
+  Metrics Reported: State-based accuracy, subset-matched response-based accuracy
+  Test Set Size: 1000
+  Multi-Turn: true
+  Context Length: Long-Context Multi-Turn category specifically tests performance with large volumes of extraneous data
+  Multi-Language: Python, Java, JavaScript (via AST evaluation categories)
+  Multi-Modal: false
+  Reproducibility: High (open source, Apache 2.0 license, PyPI package bfcl-eval available)
+  Used by:
+    - Research Community
+  Extras: Human-in-the-loop curation with 11 rounds of filtering; tests implicit action inference, error recovery, redundant action handling, and state exploration before action execution; step limit force termination at 20 steps; evaluation workflow via bfcl generate and bfcl evaluate commands

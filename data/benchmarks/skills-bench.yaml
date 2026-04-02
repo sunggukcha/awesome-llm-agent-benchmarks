@@ -1,0 +1,24 @@
+- Name: SkillsBench
+  Alias: SkillsBench
+  Src:
+    - https://github.com/harbor-ai/skillsbench
+    - https://github.com/Etelis/skillsbench-replay
+  Paper: https://arxiv.org/abs/2603.29919 (SkillReducer references SkillsBench)
+  Date: ""
+  Task Domain: Coding Agent
+  Sub-task: Task-solving with tool execution, skill-based agent evaluation
+  Difficulty Levels: Medium to Hard
+  Evaluation Method: Docker containers, tool execution, ATIF-v1.6 trajectory format; LLM-as-judge replay approach available as lightweight alternative
+  Metrics Reported: Reward score (>= 0.8 threshold for task success)
+  Test Set Size: 165 samples across 12 tasks (skillsbench-replay subset); 600 skills (SkillReducer evaluation)
+  Config: ""
+  Multi-Turn: true
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: false
+  Reproducibility: High (Docker sandbox execution)
+  Used by:
+    - Harbor AI
+    - SkillReducer (arXiv:2603.29919)
+    - SkillRouter (arXiv:2603.22455)
+  Extras: Uses terminus-2-skills agent with ATIF-v1.6 trajectory format. Skillsbench-replay provides LLM-as-judge alternative for evaluating without Docker/tool execution. Tasks cover protein analysis, HVAC control, GDP calculations, Mario game tasks, and more.

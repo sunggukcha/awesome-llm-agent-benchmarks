@@ -1,0 +1,9 @@
+- Name: AIME25
+  Alias: 2025 American Invitational Mathematics Examination
+  Src:
+    - https://artofproblemsolving.com/contests/aime
+  Date: "2025"
+  Multi-Turn: false
+  Multi-Modal: false
+  Reproducibility: High
+  Extras: AIME is a 15-problem, 3-hour examination administered in two sessions (AIME I and AIME II) per year. All problems are answered by an integer between 0 and 999. AIME I 2025 mean score was 6.16; AIME II 2025 mean score was 6.24 (both out of 15). Students qualify based on AMC 10/12 scores.

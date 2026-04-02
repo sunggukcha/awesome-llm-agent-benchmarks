@@ -1,0 +1,23 @@
+- Name: WildClawBench
+  Alias: WildClawBench
+  Src:
+    - https://github.com/InternLM/WildClawBench
+    - https://huggingface.co/datasets/internlm/WildClawBench
+    - https://internlm.github.io/WildClawBench/
+  Paper: ""
+  Date: ""
+  Task Domain: Coding Agent
+  Sub-task: 60 original tasks across 6 categories: Productivity Flow (10), Code Intelligence (12), Social Interaction (6), Search & Retrieval (11), Creative Synthesis (11), Safety Alignment (10)
+  Difficulty Levels: Hard (all frontier models score below 60%)
+  Evaluation Method: Live OpenClaw environment in isolated Docker containers; real tools (browser, bash, file system, email, calendar); ground truth injected after agent execution
+  Metrics Reported: Pass/fail scoring (0.0-1.0 scale), per-metric scores, token counts, cost, elapsed time, full conversation traces
+  Test Set Size: 60 original tasks
+  Config: ""
+  Multi-Turn: true
+  Context Length: ""
+  Multi-Language: "English, Chinese"
+  Multi-Modal: true
+  Reproducibility: High (each task runs in own Docker container with same image/data)
+  Used by:
+    - InternLM
+  Extras: Real-world benchmark testing actual tool usage rather than mocks. Top model (Claude Opus 4.6) achieves ~51.6%; all frontier models score below 55%. Supports multi-step tool orchestration, video understanding, long-horizon workflows, code generation from undocumented codebases, adversarial robustness.

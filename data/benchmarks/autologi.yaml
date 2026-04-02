@@ -1,0 +1,19 @@
+- Name: AutoLogi
+  Alias: 'AutoLogi: Automated Generation of Logic Puzzles'
+  Src:
+    - https://github.com/8188zq/AutoLogi
+  Paper: https://arxiv.org/abs/2502.16906
+  Date: "2025-02-24"
+  Task Domain: Reasoning
+  Sub-task: Logic puzzle solving
+  Difficulty Levels: Controllable
+  Evaluation Method: Program-based verification
+  Metrics Reported: Accuracy
+  Test Set Size: 357
+  Multi-Turn: false
+  Multi-Language: English, Chinese
+  Multi-Modal: false
+  Reproducibility: High
+  Used by:
+    - Research Community
+  Extras: Bilingual benchmark with controllable difficulty

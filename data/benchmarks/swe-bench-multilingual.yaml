@@ -1,0 +1,20 @@
+- Name: SWE-bench Multilingual
+  Alias: SWE-bench Multilingual
+  Src:
+    - https://swebench.com/multilingual-leaderboard.html
+    - https://github.com/princeton-nlp/SWE-smith
+    - https://huggingface.co/datasets/SWE-bench/SWE-bench_Multilingual
+  Paper: https://arxiv.org/abs/2310.06770
+  Date: 2024-10
+  Task Domain: Software Engineering
+  Sub-task: Multi-language bug fixing (C++, Java, Python, etc.)
+  Difficulty Levels: Hard
+  Evaluation Method: Docker harness
+  Metrics Reported: Resolve Rate
+  Test Set Size: 300
+  Multi-Turn: true
+  Multi-Modal: false
+  Reproducibility: High
+  Used by:
+    - Princeton NLP
+  Extras: Evaluates models on resolving issues across various programming languages.

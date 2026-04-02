@@ -1,0 +1,19 @@
+- Name: OmniDocBench
+  Alias: OmniDocBench v1.5
+  Src:
+    - https://huggingface.co/datasets/opendatalab/OmniDocBench
+    - https://opendatalab.com/OpenDataLab/OmniDocBench
+  Date: "2025"
+  Task Domain: Document Parsing
+  Sub-task: Layout detection, Table recognition (TEDS), Formula recognition (CDM), Text OCR (Edit Distance)
+  Evaluation Method: Local execution via config (Python/Conda/Docker)
+  Metrics Reported: 'Composite Score: ((1 - Text Edit Distance) * 100 + Table TEDS + Formula CDM) / 3'
+  Test Set Size: 1355
+  Config: pdf_validation.py --config
+  Multi-Turn: false
+  Multi-Modal: true
+  Reproducibility: High (via provided Docker image sunyuefeng/omnidocbench-env:v1.5)
+  Used by:
+    - OpenDataLab
+    - CVPR 2025 Community
+  Extras: Evaluates document parsing on 1,355 PDF pages covering 9 document types, 4 layout types, and 3 languages.

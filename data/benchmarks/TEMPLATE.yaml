@@ -1,0 +1,21 @@
+# Template for adding a new LLM Agent Benchmark
+# Copy this template and fill in the corresponding information
+
+- Name: ""
+  Alias: ""
+  Src: 
+   - ""
+  Task Domain: ""
+  Sub-task: ""
+  Evaluation Method: ""
+  Metrics Reported: ""
+  Test Set Size: 0
+  Config: ""
+  Multi-Turn: false
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: false
+  Reproducibility: ""
+  Used by:
+    - ""
+  Extras: ""

@@ -1,0 +1,21 @@
+- Name: SWE-bench Verified
+  Alias:
+  Src:
+    - https://github.com/princeton-nlp/SWE-bench
+    - https://swebench.com/verified.html
+    - https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified
+  Paper: https://arxiv.org/abs/2310.06770
+  Date: 
+  Task Domain: Software Engineering
+  Sub-task: Bug fixing in real-world GitHub issues
+  Difficulty Levels: Medium to Hard
+  Evaluation Method: Docker, Modal, sb-cli
+  Metrics Reported: Resolve Rate
+  Test Set Size: 500
+  Multi-Turn: true
+  Multi-Modal: false
+  Reproducibility: High
+  Used by:
+    - Princeton NLP
+    - OpenAI
+  Extras: A human-filtered subset of 500 instances from the original SWE-bench to ensure problem clarity and solvability.

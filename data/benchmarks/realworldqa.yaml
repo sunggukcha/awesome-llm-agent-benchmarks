@@ -1,0 +1,17 @@
+- Name: RealWorldQA
+  Alias: RealWorldQA
+  Src:
+    - https://huggingface.co/datasets/xai-org/RealworldQA
+    - https://arena.ai/leaderboard?leaderboard=realworldqa
+  Task Domain: Visual Question Answering (VQA)
+  Sub-task: Spatial reasoning, Object recognition, Counting, Scene understanding
+  Evaluation Method: Multiple choice (A/B/C), Yes/No, Number, Directional
+  Metrics Reported: Accuracy
+  Test Set Size: 765
+  Multi-Turn: false
+  Multi-Modal: true
+  Reproducibility: High
+  Used by:
+    - xAI (Grok-1.5 Vision Preview)
+    - Academic Research (Robust-R1, Chain-of-Visual-Thought, etc.)
+  Extras: A benchmark released by xAI to evaluate real-world visual understanding capabilities of multimodal LLMs.

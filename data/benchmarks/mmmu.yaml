@@ -1,0 +1,17 @@
+- Name: MMMU
+  Alias: MMMU (Massive Multi-discipline Multimodal Understanding)
+  Src:
+    - https://github.com/MMMU-Benchmark/MMMU
+    - https://eval.ai/web/challenges/challenge-page/2179/overview
+    - https://huggingface.co/datasets/MMMU/MMMU
+  Task Domain: Multimodal Understanding
+  Sub-task: Multi-discipline (MMMU, MMMU-Pro, MMMU-Test)
+  Difficulty Levels: Hard (expert-level)
+  Evaluation Method: Submit predictions to EvalAI leaderboard
+  Metrics Reported: Accuracy
+  Multi-Turn: false
+  Multi-Modal: true
+  Reproducibility: High (EvalAI standard evaluation)
+  Used by:
+    - Open Source Community
+  Extras: A massive multi-discipline multimodal understanding benchmark. Submissions and leaderboards are managed via EvalAI.

@@ -1,0 +1,17 @@
+- Name: Video-MME
+  Alias: Video-MME
+  Src:
+    - https://github.com/MME-Benchmarks/Video-MME
+  Date: "2025"
+  Task Domain: Video Multimodal Understanding
+  Sub-task: Knowledge, Film & Television, Sports Competition, Life Record, Multilingual (across Short, Medium, Long videos)
+  Difficulty Levels: Short (<2m), Medium (4-15m), Long (30-60m)
+  Evaluation Method: Multiple choice questions (A/B/C/D) scored across length, domain, and task type (self-evaluated, no third-party LLM judge)
+  Metrics Reported: Accuracy
+  Test Set Size: 2700
+  Multi-Turn: false
+  Multi-Modal: true
+  Reproducibility: High
+  Used by:
+    - CVPR 2025 Community
+  Extras: Evaluates video multimodal models using 900 videos (254 hours total) and 2,700 human-annotated QA pairs with video frames and subtitles as input.

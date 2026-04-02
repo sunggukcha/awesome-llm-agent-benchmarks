@@ -1,0 +1,19 @@
+- Name: NL2RepoBench
+  Alias: NL2RepoBench
+  Src:
+    - https://openreward.ai/GeneralReasoning/NL2RepoBench
+  Paper: https://arxiv.org/abs/2512.12730
+  Date: "2025"
+  Task Domain: Software Engineering
+  Sub-task: Repository generation from natural language specification
+  Difficulty Levels: 'Easy: 26, Medium: 46, Hard: 32'
+  Evaluation Method: Pytest execution in sandbox container (Pass rate as continuous reward)
+  Metrics Reported: Pass Rate
+  Test Set Size: 103
+  Multi-Turn: true
+  Multi-Modal: false
+  Reproducibility: High
+  SOTA (Best Performance): Claude Code (Sonnet 4.5) - ~40% Average Pass Rate
+  Used by:
+    - OpenReward Platform
+  Extras: Evaluates whether coding agents can build complete Python repositories from scratch based on natural language specifications.

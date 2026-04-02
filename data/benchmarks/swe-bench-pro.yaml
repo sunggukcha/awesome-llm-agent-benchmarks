@@ -1,0 +1,20 @@
+- Name: SWE-bench Pro
+  Alias: SWE-bench Pro
+  Src:
+    - https://github.com/scaleapi/SWE-bench_Pro-os
+    - https://labs.scale.com/leaderboard/swe_bench_pro_public
+    - https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro
+  Paper: https://scale.com/research/swe_bench_pro
+  Date: 2024-08
+  Task Domain: Software Engineering
+  Sub-task: Long-horizon software engineering tasks, Bug fixing, Feature implementation
+  Difficulty Levels: Hard
+  Evaluation Method: Docker containerized environments (local or Modal cloud)
+  Metrics Reported: Resolve Rate
+  Test Set Size: 731
+  Multi-Turn: true
+  Multi-Modal: false
+  Reproducibility: High
+  Used by:
+    - Scale AI
+  Extras: Independently operated by Scale AI. Uses strong copyleft licenses to reduce data contamination.

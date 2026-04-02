@@ -1,0 +1,21 @@
+- Name: Terminal-Bench 2
+  Alias: TB2.0
+  Src:
+    - https://github.com/harbor-framework/terminal-bench-2
+    - https://tbench.ai/leaderboard
+    - https://harborframework.com
+  Paper: https://arxiv.org/abs/2601.11868
+  Date: "2026-01"
+  Task Domain: terminal
+  Sub-task: Scientific Computing, Systems Programming, Cryptography, Machine Learning, Code Debugging, Infrastructure, Legacy Code Modernization
+  Difficulty Levels: 'Easy: 4, Medium: 55, Hard: 30'
+  Evaluation Method: Harbor (sandboxed environment with comprehensive tests)
+  Metrics Reported: Accuracy
+  Test Set Size: 89
+  Config: ""
+  Multi-Turn: true
+  Multi-Modal: false
+  Reproducibility: High
+  Used by:
+    - Qwen-3-6-Plus
+  Extras: 

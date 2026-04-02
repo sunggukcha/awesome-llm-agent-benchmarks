@@ -1,0 +1,19 @@
+- Name: Claw-Eval
+  Alias: Claw-Eval
+  Src:
+    - https://github.com/claw-eval/claw-eval
+    - https://claw-eval.github.io
+    - https://huggingface.co/datasets/claw-eval/Claw-Eval
+  Task Domain: LLM Agent Evaluation
+  Sub-task: 15 services, tool calling, execution in sandboxed environments
+  Difficulty Levels: Hard (Pass³ mechanism requires 3 consecutive successes)
+  Evaluation Method: Docker sandbox execution (pip install uv + bash scripts)
+  Metrics Reported: Pass³ Rate
+  Test Set Size: 139
+  Config: batch --config
+  Multi-Turn: true
+  Multi-Modal: false
+  Reproducibility: High (via Docker sandbox and Pass³ mechanism)
+  Used by:
+    - Open Source Community
+  Extras: Features a strict Pass³ mechanism where a model must succeed 3 independent times to be considered passed.

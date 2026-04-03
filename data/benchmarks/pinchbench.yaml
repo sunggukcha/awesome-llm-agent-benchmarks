@@ -1,0 +1,21 @@
+- Name: PinchBench
+  Alias: PinchBench
+  Src:
+    - https://github.com/pinchbench/skill
+  Paper: ""
+  Date: ""
+  Task Domain: Coding Agent
+  Sub-task: 23 tasks across 8 categories: Productivity (calendar, scheduling), Research (web search, data extraction), Writing (content generation), Coding (file operations), Analysis (data processing), Email (inbox management), Memory (context retrieval), and Skills (ecosystem integration)
+  Difficulty Levels: ""
+  Evaluation Method: Dual grading approach — automated grading, LLM judge evaluation, or both
+  Metrics Reported: Practical outcome success (file creation, email sent, etc.), tool usage correctness, multi-step reasoning chain quality, ambiguous instruction handling
+  Test Set Size: 23 benchmark tasks
+  Config: ""
+  Multi-Turn: true
+  Context Length: ""
+  Multi-Language: ""
+  Multi-Modal: false
+  Reproducibility: High (pre-built run.sh scripts, task templates, supports multiple runs for averaging)
+  Used by:
+    - Open Source Community
+  Extras: Real-world benchmark for OpenClaw coding agents. Evaluates practical outcomes rather than synthetic tests. Public leaderboard for model comparison.

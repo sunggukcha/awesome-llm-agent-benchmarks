@@ -1,0 +1,17 @@
+- Name: AICC Bench
+  Alias: 'Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?'
+  Src:
+    - https://huggingface.co/datasets/sungguk/aicc-bench
+    - https://sunggukcha.github.io/aicc-bench/
+  Paper: https://arxiv.org/abs/2612.30293
+  Date: "2026-12-18"
+  Task Domain: Voice agents
+  Sub-task: Evidence reuse and retrieval during full-duplex dialogue
+  Evaluation Method: Replay timed caller audio. Judge the need for another search from earlier evidence and score the answer heard by each deadline.
+  Metrics Reported: Search F1, correct spoken answers by deadline
+  Test Set Size: 932
+  Config: Fixed playback on 732 Web and 200 Docs calls. The 160 calibration calls are separate.
+  Multi-Turn: true
+  Multi-Language: English
+  Multi-Modal: true
+  Reproducibility: Saved runs and offline scorer available. Exact source reconstruction needs external snapshots. Non-commercial research terms and exclusions apply.

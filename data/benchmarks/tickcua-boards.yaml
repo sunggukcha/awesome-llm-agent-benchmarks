@@ -1,0 +1,16 @@
+- Name: TickCUA Boards
+  Src:
+    - https://huggingface.co/datasets/sungguk/TickCUA-Boards
+    - https://huggingface.co/sungguk/TickCUA-0.2M
+  Paper: https://arxiv.org/abs/2612.44286
+  Date: "2026-12-28"
+  Task Domain: Computer use
+  Sub-task: Visual memory and row grounding
+  Evaluation Method: Replay four commands in both alert orders on each of 512 fresh lists. Each pair requires two correct first actions within 600 ms of activation.
+  Metrics Reported: Timely pair success (Both), timely single-history success
+  Test Set Size: 2048
+  Config: 2,048 pairs per fit on the fresh split. The original 384-list test split is separate.
+  Multi-Turn: false
+  Multi-Language: English
+  Multi-Modal: true
+  Reproducibility: Public RGB screens, schedules, training code and first-action scoring scripts. The task uses fixed columns and a single command per trial.
